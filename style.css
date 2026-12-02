@@ -254,3 +254,13 @@ body::before {
   pointer-events: none;
   z-index: 2;
 }
+
+/* Menu mobile : déborde de 200px en haut et en bas pour couvrir les zones
+   sous la barre d'état et la barre Safari flottante (iOS 26), le contenu
+   reste dans la zone visible grâce au padding équivalent. */
+.mobile-menu-full {
+  top: -200px;
+  bottom: -200px;
+  padding-top: calc(200px + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(200px + env(safe-area-inset-bottom, 0px) + 56px);
+}

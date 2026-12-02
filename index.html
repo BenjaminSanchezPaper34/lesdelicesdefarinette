@@ -269,10 +269,10 @@
   </nav>
 
   <!-- ========== MOBILE MENU · Fullscreen fade overlay ========== -->
-  <div id="mobile-menu" class="fixed inset-0 z-[45] bg-noir flex flex-col opacity-0 pointer-events-none transition-opacity duration-400 md:hidden" style="height:100dvh;box-shadow:0 0 0 100vmax #0d0d0d">
+  <div id="mobile-menu" class="mobile-menu-full fixed left-0 right-0 z-[45] bg-noir flex flex-col opacity-0 pointer-events-none transition-opacity duration-400 md:hidden" data-lenis-prevent>
 
     <!-- Links · centré verticalement, commence sous la navbar -->
-    <nav class="flex-1 min-h-0 overflow-y-auto flex flex-col justify-center px-8 pt-20 pb-4">
+    <nav class="flex-1 min-h-0 overflow-y-auto overscroll-contain flex flex-col justify-center px-8 pt-16 pb-4" data-lenis-prevent>
       <a href="#marche-de-noel" class="mobile-menu-link block py-3.5 border-b border-white/10 text-dore text-xl font-semibold tracking-tight">Marché de Noël</a>
       <a href="#creations" class="mobile-menu-link block py-3.5 border-b border-white/10 text-white text-xl font-semibold tracking-tight">Nos produits</a>
       <a href="#commander" class="mobile-menu-link block py-3.5 border-b border-white/10 text-white text-xl font-semibold tracking-tight">Commander</a>
@@ -282,7 +282,7 @@
     </nav>
 
     <!-- Footer infos -->
-    <div class="shrink-0 px-8 pt-4 border-t border-white/10" style="padding-bottom: max(1.5rem, env(safe-area-inset-bottom, 0px));">
+    <div class="shrink-0 px-8 pt-4 pb-6 border-t border-white/10">
       <a href="tel:0640389301" data-track="tel_noel" class="flex items-center gap-3 mb-3">
         <span class="w-10 h-10 rounded-full bg-dore/15 flex items-center justify-center text-dore text-sm">📞</span>
         <span class="text-white font-medium text-base">06 40 38 93 01 · Réserver une bûche</span>
