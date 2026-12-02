@@ -53,6 +53,7 @@ const mobileMenu = document.getElementById('mobile-menu');
 function toggleMenu() {
   const isOpen = mobileMenu.classList.toggle('open');
   menuToggle.classList.toggle('active', isOpen);
+  document.documentElement.classList.toggle('menu-open', isOpen);
   if (isOpen) {
     lenis.stop();
   } else {
@@ -66,6 +67,7 @@ mobileMenu.querySelectorAll('.mobile-menu-link').forEach((link) => {
   link.addEventListener('click', () => {
     mobileMenu.classList.remove('open');
     menuToggle.classList.remove('active');
+    document.documentElement.classList.remove('menu-open');
     lenis.start();
   });
 });

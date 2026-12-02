@@ -264,3 +264,13 @@ body::before {
   padding-top: calc(200px + env(safe-area-inset-top, 0px));
   padding-bottom: calc(200px + env(safe-area-inset-bottom, 0px) + 56px);
 }
+
+/* Menu ouvert : tout l'arrière-plan passe au noir, y compris les zones que
+   Safari iOS 26 colore sous la barre d'état et la barre d'adresse. */
+html.menu-open,
+html.menu-open body {
+  background: #0d0d0d !important;
+}
+html.menu-open body > *:not(#navbar):not(#mobile-menu) {
+  visibility: hidden;
+}
