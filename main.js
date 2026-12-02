@@ -1,5 +1,5 @@
 /* ========================================
-   Les Délices de Farinette — V2 Écrin Noir
+   Les Délices de Farinette · V2 Écrin Noir
    Hero carrousel + GSAP + Lenis
    ======================================== */
 
@@ -119,7 +119,7 @@ gsap.to('.hero-content', {
 });
 
 // ==========================================
-// REVEAL ANIMATIONS — plus douces, organiques
+// REVEAL ANIMATIONS · plus douces, organiques
 // ==========================================
 document.querySelectorAll('.reveal').forEach((el) => {
   const isInGrid = el.closest('.grid') || el.closest('.flex.gap-6');
@@ -141,7 +141,7 @@ document.querySelectorAll('.reveal').forEach((el) => {
 });
 
 // ==========================================
-// SECTION ORNAMENTS — fade in au scroll
+// SECTION ORNAMENTS · fade in au scroll
 // ==========================================
 document.querySelectorAll('.section-ornament').forEach((el) => {
   ScrollTrigger.create({
@@ -152,7 +152,7 @@ document.querySelectorAll('.section-ornament').forEach((el) => {
 });
 
 // ==========================================
-// ÉVÉNEMENTS — Vercel Web Analytics (tel, réseaux, avis, itinéraire)
+// ÉVÉNEMENTS · Vercel Web Analytics (tel, réseaux, avis, itinéraire)
 // ==========================================
 document.addEventListener('click', (e) => {
   const a = e.target.closest('a');
@@ -170,7 +170,7 @@ document.addEventListener('click', (e) => {
 });
 
 // ==========================================
-// AVIS GOOGLE — note + avis à jour via /api/reviews
+// AVIS GOOGLE · note + avis à jour via /api/reviews
 // En cas d'échec (API non configurée, réseau), les valeurs
 // statiques du HTML restent affichées.
 // ==========================================
@@ -215,7 +215,7 @@ document.addEventListener('click', (e) => {
         <blockquote class="bg-white/[0.03] border border-white/5 rounded-2xl p-6">
           <div class="flex items-center gap-0.5 text-dore text-xs mb-3">★★★★★</div>
           <p class="text-white/40 text-sm leading-relaxed italic mb-4">"${esc(r.text)}"</p>
-          <footer class="text-white/25 text-xs">— ${esc(shortName(r.author))}</footer>
+          <footer class="text-white/25 text-xs">${esc(shortName(r.author))}</footer>
         </blockquote>`
         )
         .join('');
@@ -226,7 +226,7 @@ document.addEventListener('click', (e) => {
 })();
 
 // ==========================================
-// CREATION SCROLL — drag to scroll
+// CREATION SCROLL · drag to scroll
 // ==========================================
 const scrollContainer = document.querySelector('.creation-scroll');
 if (scrollContainer) {

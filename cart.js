@@ -1,5 +1,5 @@
 /* ========================================
-   Les Délices de Farinette — Cart system
+   Les Délices de Farinette · Cart system
    Standalone script pour commander.html
    ======================================== */
 
@@ -133,7 +133,7 @@ cartFloat.addEventListener('click', openDrawer);
 cartClose.addEventListener('click', closeDrawer);
 cartOverlay.addEventListener('click', closeDrawer);
 
-// Checkout — call API
+// Checkout · call API
 cartCheckout.addEventListener('click', async () => {
   const items = Object.entries(cart)
     .filter(([, item]) => item.qty > 0)
@@ -171,7 +171,7 @@ if (new URLSearchParams(window.location.search).get('success') === 'true') {
   banner.className = 'fixed top-0 left-0 right-0 z-[60] bg-chocolat text-creme text-center px-6 py-4 shadow-lg';
   banner.innerHTML = `
     <p class="font-semibold text-base">✓ Merci, votre commande est confirmée !</p>
-    <p class="text-creme/70 text-sm mt-1">Vous recevrez un reçu par email. Retrait en boutique au créneau choisi — Avenue de la Méditerranée, Vias Plage.</p>
+    <p class="text-creme/70 text-sm mt-1">Vous recevrez un reçu par email. Retrait en boutique au créneau choisi, Avenue de la Méditerranée, Vias Plage.</p>
   `;
   document.body.appendChild(banner);
   // Nettoie l'URL pour éviter de réafficher la bannière au refresh
