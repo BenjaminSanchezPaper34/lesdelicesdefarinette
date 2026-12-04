@@ -255,6 +255,12 @@ body::before {
   z-index: 2;
 }
 
+/* Carte du marché : colonnes en flux (maçonnerie) pour éviter les trous */
+.noel-carte > div {
+  break-inside: avoid;
+  margin-bottom: 1.5rem;
+}
+
 /* Menu mobile : déborde de 200px en haut et en bas pour couvrir les zones
    sous la barre d'état et la barre Safari flottante (iOS 26), le contenu
    reste dans la zone visible grâce au padding équivalent. */
