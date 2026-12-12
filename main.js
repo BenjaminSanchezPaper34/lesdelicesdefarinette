@@ -154,7 +154,9 @@ document.querySelectorAll('.section-ornament').forEach((el) => {
 });
 
 // ==========================================
-// ÉVÉNEMENTS · Vercel Web Analytics (tel, réseaux, avis, itinéraire)
+// ÉVÉNEMENTS · Vercel Web Analytics : chaque lien de contact est compté
+// automatiquement (tel, WhatsApp, e-mail, itinéraire, réseaux, avis).
+// data-track="nom" sur un lien force un nom précis (ex. tel_noel).
 // ==========================================
 document.addEventListener('click', (e) => {
   const a = e.target.closest('a');
@@ -163,6 +165,9 @@ document.addEventListener('click', (e) => {
   let name = a.dataset.track;
   if (!name) {
     if (href.startsWith('tel:')) name = 'tel';
+    else if (href.includes('wa.me') || href.includes('whatsapp.com')) name = 'whatsapp';
+    else if (href.startsWith('mailto:')) name = 'email';
+    else if (/google\.[a-z.]+\/maps|maps\.app\.goo\.gl|maps\.apple\.com/.test(href)) name = 'itineraire';
     else if (href.includes('instagram.com')) name = 'instagram';
     else if (href.includes('tiktok.com')) name = 'tiktok';
     else if (href.includes('facebook.com')) name = 'facebook';
