@@ -222,27 +222,6 @@
   }
   </script>
 
-  <!-- Schema.org · Dégustation du 13 décembre (à retirer après le 13) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Dégustation des créations de Noël des Délices de Farinette",
-    "description": "Venez goûter nos créations de Noël au chalet avant de passer commande pour les fêtes : bûches, trompe-l'œil de fêtes, oursons guimauve.",
-    "startDate": "2026-12-13T08:00:00+01:00",
-    "endDate": "2026-12-13T12:00:00+01:00",
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": { "@type": "Place", "name": "Chalet des Délices de Farinette, marché de Noël de Vias", "address": { "@type": "PostalAddress", "streetAddress": "Place des Arènes", "addressLocality": "Vias", "postalCode": "34450", "addressCountry": "FR" } },
-    "organizer": { "@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr" },
-    "performer": { "@type": "Organization", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr" },
-    "image": "https://lesdelicesdefarinette.fr/assets/img/hero-entremet.webp",
-    "url": "https://lesdelicesdefarinette.fr/#degustation",
-    "isAccessibleForFree": true,
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://lesdelicesdefarinette.fr/#degustation", "validFrom": "2026-12-09" }
-  }
-  </script>
-
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -287,14 +266,14 @@
     <div class="md:hidden flex items-center gap-3 pl-4 pr-[68px] min-h-[72px] py-2 text-left" style="padding-top:max(0.5rem,env(safe-area-inset-top))">
       <span class="text-2xl leading-none" aria-hidden="true">🎄</span>
       <span class="leading-snug">
-        <a href="#marche-de-noel" class="block text-[15px]">Marché de Noël &middot; Place des Arènes</a>
-        <a href="#degustation" class="block text-sm font-medium text-white/90">Dim. 13 déc. : dégustation 8h à 12h</a>
+        <a href="#marche-de-noel" class="block text-[15px]">Marché de Noël &middot; 5 au 27 déc.</a>
+        <span class="block text-sm font-medium text-white/90">Place des Arènes &middot; 11h à 20h</span>
         <span class="block text-sm font-medium text-white/90">Bûches : <a href="tel:0640389301" data-track="tel_noel" class="underline whitespace-nowrap font-semibold text-white">06 40 38 93 01</a></span>
       </span>
     </div>
     <!-- Desktop : une ligne -->
     <div class="hidden md:block text-center text-sm px-4 py-2.5">
-      🎄 Du 5 au 27 décembre, <a href="#marche-de-noel" class="underline">marché de Noël de Vias</a>, place des Arènes &middot; <a href="#degustation" class="underline">Dégustation dimanche 13, 8h à 12h</a> &middot; Bûches au <a href="tel:0640389301" data-track="tel_noel" class="underline whitespace-nowrap">06 40 38 93 01</a>
+      🎄 Du 5 au 27 décembre, <a href="#marche-de-noel" class="underline">marché de Noël de Vias</a>, place des Arènes &middot; Bûches au <a href="tel:0640389301" data-track="tel_noel" class="underline whitespace-nowrap">06 40 38 93 01</a>
     </div>
   </div>
 
@@ -362,12 +341,6 @@
       <div class="mb-6 md:mb-8 opacity-0" data-hero-anim>
         <img src="assets/img/logo.svg" alt="Les Délices de Farinette" class="h-20 md:h-36 w-auto mx-auto">
       </div>
-      <!-- Dégustation du 13 décembre : à retirer après le 13 -->
-      <div class="mb-5 opacity-0" data-hero-anim>
-        <a href="#degustation" class="noel-ribbon inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-white text-sm md:text-base font-semibold">
-          <span aria-hidden="true">🍰</span><span class="md:hidden">Dim. 13 déc. : dégustation 8h à 12h</span><span class="hidden md:inline">Dimanche 13 décembre, 8h à 12h : dégustation au chalet</span>
-        </a>
-      </div>
       <!-- Marché de Noël 2026 : à retirer après le 27 décembre -->
       <h1 class="font-serif italic text-white text-[clamp(30px,6vw,56px)] font-semibold leading-[1.1] tracking-[-0.5px] mb-4 opacity-0" data-hero-anim>
         <span class="sr-only">Les Délices de Farinette, boulangerie-pâtisserie artisanale : </span>Retrouvez-nous au marché de Noël de Vias
@@ -425,14 +398,6 @@
         <h2 class="font-serif italic text-[clamp(32px,5vw,60px)] font-semibold tracking-[-1px]">Retrouvez-nous au marché de Noël</h2>
         <div class="w-16 h-[1px] bg-dore/50 mx-auto mt-6 mb-6"></div>
         <p class="text-white/70 text-lg leading-relaxed">Au marché de Noël de Vias, place des Arènes. Du <strong class="text-white">5 au 27 décembre</strong>, Les Délices de Farinette s'installent au chalet de Noël avec leurs bûches, trompe-l'œil de fêtes et douceurs artisanales.</p>
-      </div>
-      <!-- Dégustation du 13 décembre : à retirer après le 13 -->
-      <div id="degustation" class="noel-ribbon relative rounded-3xl max-w-4xl mx-auto mb-10 px-6 py-8 md:px-12 md:py-10 text-center reveal">
-        <p class="font-script text-[#fff3d6] text-xl md:text-2xl mb-2">Dimanche 13 décembre</p>
-        <h3 class="font-serif italic text-white text-[clamp(26px,4vw,42px)] font-semibold leading-tight">Dégustation au chalet, de 8h à 12h</h3>
-        <p class="text-white/90 text-base md:text-lg leading-relaxed mt-4 max-w-2xl mx-auto">Venez goûter nos créations avant de passer commande pour les fêtes : bûches, trompe-l'œil de fêtes, oursons guimauve.</p>
-        <p class="text-white/80 text-base mt-3">Chalet des Délices de Farinette &middot; Marché de Noël de Vias, place des Arènes</p>
-        <a href="degustation-13-decembre.ics" download data-track="agenda_degustation" class="inline-block mt-6 bg-white text-[#a50d25] text-base font-semibold px-7 py-3.5 rounded-full hover:bg-[#fff3d6] transition-colors">Ajouter à mon agenda</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto mb-14 reveal">
         <div class="bg-noir-light border border-dore/15 rounded-2xl p-5 text-center"><p class="text-dore text-sm font-semibold uppercase tracking-wider mb-1">Retrait</p><p class="text-white text-base">Tous les jours, 11h à 20h, au chalet de Noël</p></div>
