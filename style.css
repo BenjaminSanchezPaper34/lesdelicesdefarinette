@@ -58,11 +58,11 @@ body::after {
 #navbar::before {
   content: '';
   position: absolute;
-  inset: 0 0 -64px 0;
+  inset: 0 0 -24px 0;
   z-index: -1;
   pointer-events: none;
   /* Fondu linéaire : noir plein en haut, 0 en bas, sans palier */
-  background: rgb(13,13,13); /* le masque fait le fondu (sinon il se cumule au dégradé) */
+  background: rgba(13,13,13,0.5); /* part de 50 %, le masque fait le fondu jusqu à 0 */
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 100%);
