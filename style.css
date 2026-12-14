@@ -49,6 +49,31 @@ body::after {
   border-bottom: none;
 }
 
+/* Header en sécurité : fondu noir progressif + flou de l'arrière-plan,
+   pour garder logo et liens lisibles sur fond noir comme sur fond crème.
+   Toujours actif sur desktop ; sur mobile, seulement une fois le hero quitté. */
+#navbar {
+  transition-property: opacity, background-color, border-color;
+}
+#navbar::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 -36px 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(13,13,13,0.92) 0%, rgba(13,13,13,0.72) 55%, rgba(13,13,13,0) 100%);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 55%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+#navbar.scrolled::before { opacity: 1; }
+@media (min-width: 768px) {
+  #navbar::before { opacity: 1; }
+}
+
 /* --- Nav links underline doré --- */
 .nav-link { position: relative; }
 .nav-link::after {

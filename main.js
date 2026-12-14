@@ -38,6 +38,17 @@ ScrollTrigger.create({
   },
 });
 
+// --- Desktop : le header se pose sous la bannière en haut de page,
+// puis remonte en haut de l'écran au scroll (plus de chevauchement).
+const ribbon = document.querySelector('.noel-ribbon');
+function placeNav() {
+  if (!ribbon || window.innerWidth < 768) { navbar.style.top = ''; return; }
+  navbar.style.top = Math.max(0, ribbon.offsetHeight - window.scrollY) + 'px';
+}
+placeNav();
+window.addEventListener('scroll', placeNav, { passive: true });
+window.addEventListener('resize', placeNav);
+
 // --- Nav logo : apparaît quand le hero n'est plus visible ---
 ScrollTrigger.create({
   trigger: '#hero',
