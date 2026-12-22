@@ -13,38 +13,13 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            noir: '#0d0d0d',
-            'noir-light': '#1a1a1a',
-            creme: '#f5ede0',
-            'creme-dark': '#e8dcc8',
-            dore: '#c9a96e',
-            'dore-light': '#e0c68a',
-            'dore-dark': '#a88b52',
-            chocolat: '#3c2415',
-            rose: '#d4a0a0',
-          },
-          fontFamily: {
-            serif: ['Playfair Display', 'Georgia', 'serif'],
-            script: ['Caveat', 'cursive'],
-            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-          },
-        },
-      },
-    }
-  </script>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/playfair-italic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/jakarta.woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts.css">
 
   <link rel="stylesheet" href="style.css">
+  <!-- Tailwind compilé (npm run css), après style.css : même ordre de cascade qu'avant -->
+  <link rel="stylesheet" href="/tailwind.css">
 </head>
 <body class="bg-noir text-white font-sans antialiased">
 
@@ -64,11 +39,11 @@
 
     <div class="relative max-w-7xl mx-auto px-6">
       <div class="text-center mb-16">
-        <p class="font-script text-dore-dark text-xl md:text-2xl mb-3">Click & Collect</p>
+        <p class="font-script text-dore-encre text-xl md:text-2xl mb-3">Click & Collect</p>
         <h2 class="font-serif italic text-[clamp(32px,5vw,60px)] font-semibold tracking-[-1px] text-chocolat">
           Commander en ligne
         </h2>
-        <p class="text-chocolat/50 text-base mt-4 max-w-lg mx-auto">Commandez vos pâtisseries et retirez-les en boutique. Commande la veille avant 18h pour un retrait dès le lendemain.</p>
+        <p class="text-chocolat/75 text-base mt-4 max-w-lg mx-auto">Commandez vos pâtisseries et retirez-les en boutique. Commande la veille avant 18h pour un retrait dès le lendemain.</p>
       </div>
 
       <!-- Entremets trompe-l'œil -->
@@ -86,7 +61,7 @@
               <img src="assets/img/entremet-fraise.webp" alt="Entremet Fraise trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Fraise</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse fraise, insert confit, biscuit amande</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse fraise, insert confit, biscuit amande</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -100,7 +75,7 @@
               <img src="assets/img/entremet-mangue.webp" alt="Entremet Mangue trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Mangue</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse mangue, coeur passion, sablé coco</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse mangue, coeur passion, sablé coco</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -114,7 +89,7 @@
               <img src="assets/img/entremet-citron.webp" alt="Entremet Citron trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Citron</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Crémeux citron, meringue italienne, sablé breton</p>
+            <p class="text-chocolat/75 text-sm mb-3">Crémeux citron, meringue italienne, sablé breton</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -128,7 +103,7 @@
               <img src="assets/img/entremet-pistache.webp" alt="Entremet Pistache trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Pistache</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse pistache, insert griotte, dacquoise</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse pistache, insert griotte, dacquoise</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -142,7 +117,7 @@
               <img src="assets/img/entremet-pecan.webp" alt="Entremet Pécan trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Pécan</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse pécan, caramel, sablé noisette</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse pécan, caramel, sablé noisette</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -156,7 +131,7 @@
               <img src="assets/img/entremet-peche.webp" alt="Entremet Pêche trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Pêche</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse pêche, insert abricot, biscuit amande</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse pêche, insert abricot, biscuit amande</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -170,7 +145,7 @@
               <img src="assets/img/entremet-arachide.webp" alt="Entremet Arachide trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Arachide</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse arachide, coeur praliné, croustillant chocolat</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse arachide, coeur praliné, croustillant chocolat</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -184,7 +159,7 @@
               <img src="assets/img/entremet-vanille.webp" alt="Entremet Vanille trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Vanille</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Crémeux & mousse vanille, croquant riz soufflé noisette, enrobage chocolat blanc</p>
+            <p class="text-chocolat/75 text-sm mb-3">Crémeux & mousse vanille, croquant riz soufflé noisette, enrobage chocolat blanc</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -198,7 +173,7 @@
               <img src="assets/img/entremet-pomme.webp" alt="Entremet Pomme trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Pomme</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse pomme, caramel, crumble cannelle</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse pomme, caramel, crumble cannelle</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -212,7 +187,7 @@
               <img src="assets/img/entremet-framboise.webp" alt="Entremet Framboise trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Framboise</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Biscuit amande, croquant chocolat blanc, gélifié & ganache montée framboise, mousse vanille, enrobage chocolat blanc</p>
+            <p class="text-chocolat/75 text-sm mb-3">Biscuit amande, croquant chocolat blanc, gélifié & ganache montée framboise, mousse vanille, enrobage chocolat blanc</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -226,7 +201,7 @@
               <img src="assets/img/entremet-coco.webp" alt="Entremet Coco trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Coco</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse coco, insert exotique, biscuit coco</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse coco, insert exotique, biscuit coco</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -240,7 +215,7 @@
               <img src="assets/img/entremet-cabosse.webp" alt="Entremet Cabosse trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Cabosse</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse chocolat grand cru, coeur fondant</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse chocolat grand cru, coeur fondant</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -254,7 +229,7 @@
               <img src="assets/img/entremet-myrtille.webp" alt="Entremet Myrtille trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Myrtille</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse myrtille, confit cassis, biscuit amande</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse myrtille, confit cassis, biscuit amande</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -268,7 +243,7 @@
               <img src="assets/img/entremet-tulipe.webp" alt="Entremet Tulipe trompe-l'oeil" class="w-full h-full object-contain p-4" loading="lazy">
               </div>
             <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat">Tulipe</h4><span class="text-chocolat font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
-            <p class="text-chocolat/50 text-sm mb-3">Mousse florale, insert fruit de la passion</p>
+            <p class="text-chocolat/75 text-sm mb-3">Mousse florale, insert fruit de la passion</p>
             <div class="cart-controls flex items-center gap-2">
               <button class="cart-minus w-9 h-9 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center text-lg hover:bg-chocolat hover:text-creme transition-colors" aria-label="Retirer">&minus;</button>
               <span class="cart-qty w-8 text-center font-semibold text-chocolat text-base">0</span>
@@ -284,7 +259,7 @@
                 <span class="bg-chocolat/60 text-creme text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full">Bientôt disponible</span>
               </div>
             </div>
-            <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat/35">Noisette</h4><span class="text-chocolat/30 font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
+            <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat/35">Noisette</h4><span class="text-chocolat/75 font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
             <p class="text-chocolat/20 text-sm mb-3">Mousse noisette, praliné feuilleté, dacquoise</p>
           </div>
 
@@ -296,7 +271,7 @@
                 <span class="bg-chocolat/60 text-creme text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full">Bientôt disponible</span>
               </div>
             </div>
-            <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat/35">Passion</h4><span class="text-chocolat/30 font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
+            <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat/35">Passion</h4><span class="text-chocolat/75 font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
             <p class="text-chocolat/20 text-sm mb-3">Mousse passion, insert mangue, sablé coco</p>
           </div>
 
@@ -308,7 +283,7 @@
                 <span class="bg-chocolat/60 text-creme text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full">Bientôt disponible</span>
               </div>
             </div>
-            <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat/35">Café</h4><span class="text-chocolat/30 font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
+            <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat/35">Café</h4><span class="text-chocolat/75 font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
             <p class="text-chocolat/20 text-sm mb-3">Crémeux café, croquant riz soufflé café, mousse vanille, enrobage chocolat au lait</p>
           </div>
 
@@ -320,7 +295,7 @@
                 <span class="bg-chocolat/60 text-creme text-xs font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full">Bientôt disponible</span>
               </div>
             </div>
-            <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat/35">Cassis</h4><span class="text-chocolat/30 font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
+            <div class="flex items-baseline justify-between gap-2 mb-1"><h4 class="font-serif italic text-lg md:text-xl font-semibold text-chocolat/35">Cassis</h4><span class="text-chocolat/75 font-semibold text-base whitespace-nowrap">6,90&nbsp;&euro;</span></div>
             <p class="text-chocolat/20 text-sm mb-3">Mousse cassis, insert violette, génoise amande</p>
           </div>
 
@@ -331,7 +306,7 @@
       <div class="mt-16 text-center">
         <div class="inline-flex items-center gap-3 bg-white/50 backdrop-blur-sm border border-dore/15 rounded-full px-6 py-3">
           <span class="text-lg">📍</span>
-          <p class="text-chocolat/60 text-base">Retrait en boutique &middot; Avenue de la Méditerranée, Vias Plage</p>
+          <p class="text-chocolat/75 text-base">Retrait en boutique &middot; Avenue de la Méditerranée, Vias Plage</p>
         </div>
       </div>
     </div>
@@ -349,7 +324,7 @@
     <!-- Header -->
     <div class="flex items-center justify-between px-6 py-5 border-b border-dore/15">
       <h3 class="font-serif italic text-2xl font-semibold text-chocolat">Votre panier</h3>
-      <button id="cart-close" class="text-chocolat/40 hover:text-chocolat transition-colors" aria-label="Fermer">
+      <button id="cart-close" class="text-chocolat/75 hover:text-chocolat transition-colors" aria-label="Fermer">
         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12"/></svg>
       </button>
     </div>
@@ -368,9 +343,9 @@
       <button id="cart-checkout" class="w-full bg-chocolat text-creme text-base font-semibold py-4 rounded-full hover:bg-dore transition-colors duration-300 disabled:opacity-40 disabled:cursor-not-allowed" disabled>
         Payer ma commande
       </button>
-      <p class="text-chocolat/40 text-sm text-center mt-3">Paiement sécurisé par Stripe</p>
-      <p class="text-chocolat/40 text-sm text-center mt-1">Commande la veille avant 18h &middot; Annulation jusqu'à 24h avant le retrait</p>
-      <p class="text-chocolat/40 text-sm text-center mt-1">En payant, vous acceptez nos <a href="/cgv.html" class="underline hover:text-dore-dark transition-colors">conditions générales de vente</a></p>
+      <p class="text-chocolat/75 text-sm text-center mt-3">Paiement sécurisé par Stripe</p>
+      <p class="text-chocolat/75 text-sm text-center mt-1">Commande la veille avant 18h &middot; Annulation jusqu'à 24h avant le retrait</p>
+      <p class="text-chocolat/75 text-sm text-center mt-1">En payant, vous acceptez nos <a href="/cgv.html" class="underline hover:text-dore-dark transition-colors">conditions générales de vente</a></p>
     </div>
   </div>
 

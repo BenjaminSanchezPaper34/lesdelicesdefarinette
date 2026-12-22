@@ -15,38 +15,13 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            noir: '#0d0d0d',
-            'noir-light': '#1a1a1a',
-            creme: '#f5ede0',
-            'creme-dark': '#e8dcc8',
-            dore: '#c9a96e',
-            'dore-light': '#e0c68a',
-            'dore-dark': '#a88b52',
-            chocolat: '#3c2415',
-            rose: '#d4a0a0',
-          },
-          fontFamily: {
-            serif: ['Playfair Display', 'Georgia', 'serif'],
-            script: ['Caveat', 'cursive'],
-            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-          },
-        },
-      },
-    }
-  </script>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/playfair-italic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/jakarta.woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts.css">
 
   <link rel="stylesheet" href="style.css">
+  <!-- Tailwind compilé (npm run css), après style.css : même ordre de cascade qu'avant -->
+  <link rel="stylesheet" href="/tailwind.css">
 </head>
 <body class="bg-creme text-chocolat font-sans antialiased">
 
@@ -66,7 +41,7 @@
 
     <div class="relative max-w-3xl mx-auto px-6">
       <h1 class="font-serif italic text-[clamp(30px,5vw,48px)] font-semibold tracking-[-1px] mb-4">Conditions générales de vente</h1>
-      <p class="text-chocolat/50 text-base mb-12">Service de commande en ligne avec retrait en boutique (Click &amp; Collect), en vigueur au 10 juillet 2026.</p>
+      <p class="text-chocolat/75 text-base mb-12">Service de commande en ligne avec retrait en boutique (Click &amp; Collect), en vigueur au 10 juillet 2026.</p>
 
       <div class="space-y-10 text-base leading-relaxed text-chocolat/70">
 
@@ -76,7 +51,7 @@
             <strong>Lac Désiré</strong>, enseigne « Les Délices de Farinette »<br>
             SIREN 834 166 100 · Gérant : Bernard Tonnaire<br>
             Avenue de la Méditerranée, 34450 Vias Plage, France<br>
-            Téléphone : <a href="tel:0467217659" class="text-dore-dark hover:text-dore transition-colors">04 67 21 76 59</a>
+            Téléphone : <a href="tel:0467217659" class="text-dore-encre hover:text-dore transition-colors">04 67 21 76 59</a>
           </p>
         </section>
 
@@ -190,7 +165,7 @@
             gratuitement à un médiateur de la consommation en cas de litige non résolu directement avec la boutique.
             Les coordonnées du médiateur compétent sont disponibles sur demande en boutique.
             Le client peut également utiliser la plateforme européenne de règlement des litiges :
-            <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener" class="text-dore-dark hover:text-dore transition-colors">ec.europa.eu/consumers/odr</a>.
+            <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener" class="text-dore-encre hover:text-dore transition-colors">ec.europa.eu/consumers/odr</a>.
           </p>
         </section>
 
@@ -198,7 +173,7 @@
           <h2 class="font-serif italic text-2xl font-semibold text-chocolat mb-3">Article 11 : Données personnelles</h2>
           <p>
             Les données collectées lors de la commande sont utilisées uniquement pour son traitement et sa remise.
-            Voir nos <a href="/mentions-legales.html" class="text-dore-dark hover:text-dore transition-colors">mentions légales</a>
+            Voir nos <a href="/mentions-legales.html" class="text-dore-encre hover:text-dore transition-colors">mentions légales</a>
             pour le détail du traitement des données et l'exercice de vos droits.
           </p>
         </section>
@@ -213,7 +188,7 @@
 
       </div>
 
-      <div class="mt-14 pt-8 border-t border-dore/20 flex flex-wrap gap-x-6 gap-y-2 text-sm text-chocolat/50">
+      <div class="mt-14 pt-8 border-t border-dore/20 flex flex-wrap gap-x-6 gap-y-2 text-sm text-chocolat/75">
         <a href="/" class="hover:text-dore-dark transition-colors">Accueil</a>
         <a href="/mentions-legales.html" class="hover:text-dore-dark transition-colors">Mentions légales</a>
       </div>

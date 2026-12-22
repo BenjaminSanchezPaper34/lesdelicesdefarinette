@@ -4,11 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0d0d0d">
+  <meta name="color-scheme" content="light only">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <title>Bûches de Noël à Vias · Les Délices de Farinette au marché de Noël, centre-ville</title>
-  <meta name="description" content="Bûches de Noël artisanales dès 32 € à Vias. Du 5 au 27 décembre au marché de Noël, place des Arènes, 11h à 20h. Réservation au 06 40 38 93 01.">
+  <meta name="description" content="Bûches de Noël artisanales dès 32 € à Vias. Du 5 au 27 décembre au marché de Noël, place des Arènes, 11h à 20h. Commandes de bûches jusqu'au 22 décembre.">
   <meta name="keywords" content="boulangerie Vias Plage, pâtisserie Vias, entremets artisanaux Vias Plage, boulangerie artisanale 34450, viennoiseries Vias, pain artisanal Vias Plage, Les Délices de Farinette, pâtisserie Hérault, boulangerie ouverte dimanche Vias, entremet trompe-l'oeil Vias">
   <meta name="robots" content="index, follow">
+  <!-- Marché de Noël 2026 : ferme les commandes de bûches le 23 décembre à 0h (classes si-ouvert / si-clos). À retirer après le 27. -->
+  <script>if (Date.now() >= Date.parse('2026-12-23T00:00:00+01:00')) document.documentElement.classList.add('commandes-closes');</script>
+  <style>html:not(.commandes-closes) .si-clos, html.commandes-closes .si-ouvert { display: none !important; }</style>
   <link rel="canonical" href="https://lesdelicesdefarinette.fr/">
 
   <!-- Favicons -->
@@ -17,8 +21,6 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
 
   <!-- Perf : préconnexions CDN + préchargement du visuel hero -->
-  <link rel="preconnect" href="https://unpkg.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="preload" as="image" href="assets/img/hero-entremet.webp" fetchpriority="high">
 
   <!-- Geo Tags · référencement local -->
@@ -29,7 +31,7 @@
 
   <!-- Open Graph -->
   <meta property="og:title" content="Les Délices de Farinette · Marché de Noël de Vias, du 5 au 27 décembre">
-  <meta property="og:description" content="Bûches de Noël artisanales dès 32 € à Vias. Du 5 au 27 décembre au marché de Noël, place des Arènes, 11h à 20h. Réservation au 06 40 38 93 01.">
+  <meta property="og:description" content="Bûches de Noël artisanales dès 32 € à Vias. Du 5 au 27 décembre au marché de Noël, place des Arènes, 11h à 20h. Commandes de bûches jusqu'au 22 décembre.">
   <meta property="og:image" content="https://lesdelicesdefarinette.fr/assets/img/hero-entremet.webp">
   <meta property="og:image:width" content="1600">
   <meta property="og:image:height" content="1986">
@@ -42,7 +44,7 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Les Délices de Farinette · Marché de Noël de Vias, du 5 au 27 décembre">
-  <meta name="twitter:description" content="Bûches de Noël artisanales dès 32 € à Vias. Du 5 au 27 décembre au marché de Noël, place des Arènes, 11h à 20h. Réservation au 06 40 38 93 01.">
+  <meta name="twitter:description" content="Bûches de Noël artisanales dès 32 € à Vias. Du 5 au 27 décembre au marché de Noël, place des Arènes, 11h à 20h. Commandes de bûches jusqu'au 22 décembre.">
   <meta name="twitter:image" content="https://lesdelicesdefarinette.fr/assets/img/hero-entremet.webp">
 
   <!-- Schema.org · LocalBusiness / Bakery (JSON-LD) -->
@@ -146,7 +148,7 @@
         "name": "Quels sont les horaires d'ouverture de la boulangerie Les Délices de Farinette à Vias Plage ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La boulangerie-pâtisserie Les Délices de Farinette (« la Farinette » pour les habitués) est fermée depuis le 27 septembre 2026 pour la saison. Réouverture au printemps 2027, avenue de la Méditerranée à Vias Plage (34450). En saison, elle est ouverte 7 jours sur 7 de 7h00 à 19h00. Une annonce pour l'hiver arrive prochainement sur Instagram."
+          "text": "La boulangerie-pâtisserie Les Délices de Farinette (« la Farinette » pour les habitués) est fermée depuis le 27 septembre 2026 pour la saison. Réouverture au printemps 2027, avenue de la Méditerranée à Vias Plage (34450). En saison, elle est ouverte 7 jours sur 7 de 7h00 à 19h00. Du 5 au 27 décembre 2026, retrouvez-nous au chalet du marché de Noël de Vias, place des Arènes."
         }
       },
       {
@@ -162,7 +164,7 @@
         "name": "Peut-on commander des entremets et pâtisseries à l'avance ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Oui, les commandes d'entremets, gâteaux sur mesure et plateaux de viennoiseries se font par téléphone. Du 5 au 27 décembre 2026, réservez vos bûches au 06 40 38 93 01, au moins 48 heures à l'avance (pour le 24 décembre, au plus tard le 22). Retrait au chalet du marché de Noël de Vias, place des Arènes, tous les jours de 11h à 20h, paiement sur place."
+          "text": "Oui, les commandes d'entremets, gâteaux sur mesure et plateaux de viennoiseries se font par téléphone. Pour Noël 2026, les commandes de bûches sont prises jusqu'au 22 décembre inclus, au 06 40 38 93 01. Retrait au chalet du marché de Noël de Vias, place des Arènes, tous les jours de 11h à 20h, paiement sur place."
         }
       },
       {
@@ -178,13 +180,13 @@
         "name": "La boulangerie est-elle ouverte en hiver ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Les Délices de Farinette est une boulangerie saisonnière, ouverte principalement en saison estivale. Du 5 au 27 décembre 2026, retrouvez-nous au chalet du marché de Noël de Vias, place des Arènes, tous les jours de 11h à 20h (commandes au 06 40 38 93 01). Réouverture de la boutique de Vias Plage au printemps."
+          "text": "Les Délices de Farinette est une boulangerie saisonnière, ouverte principalement en saison estivale. Du 5 au 27 décembre 2026, retrouvez-nous au chalet du marché de Noël de Vias, place des Arènes, tous les jours de 11h à 20h. Réouverture de la boutique de Vias Plage au printemps."
         }
       },
       {
         "@type": "Question",
         "name": "Où acheter une bûche de Noël artisanale à Vias ?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Au chalet des Délices de Farinette, au marché de Noël de Vias, place des Arènes, du 5 au 27 décembre 2026, tous les jours de 11h à 20h. Quatre bûches maison : Bûche Poulain, Casse-noisette, La forêt et La passion." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Au chalet des Délices de Farinette, au marché de Noël de Vias, place des Arènes, du 5 au 27 décembre 2026, tous les jours de 11h à 20h. Quatre bûches maison, sur commande jusqu'au 22 décembre : Bûche Poulain, Casse-noisette, La forêt et La passion." }
       },
       {
         "@type": "Question",
@@ -194,7 +196,7 @@
       {
         "@type": "Question",
         "name": "Jusqu'à quand commander sa bûche pour Noël ?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Les bûches se réservent au moins 48 heures à l'avance au 06 40 38 93 01. Pour le réveillon du 24 décembre, commandez au plus tard le 22 décembre. Retrait au chalet, paiement sur place." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Les commandes de bûches sont prises jusqu'au 22 décembre 2026 inclus, au 06 40 38 93 01. Après cette date, elles sont closes. Retrait au chalet, paiement sur place." }
       }
     ]
   }
@@ -223,39 +225,14 @@
   </script>
 
   <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            noir: '#0d0d0d',
-            'noir-light': '#1a1a1a',
-            creme: '#f5ede0',
-            'creme-dark': '#e8dcc8',
-            dore: '#c9a96e',
-            'dore-light': '#e0c68a',
-            'dore-dark': '#a88b52',
-            chocolat: '#3c2415',
-            rose: '#d4a0a0',
-          },
-          fontFamily: {
-            serif: ['Playfair Display', 'Georgia', 'serif'],
-            script: ['Caveat', 'cursive'],
-            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-          },
-        },
-      },
-    }
-  </script>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/playfair-italic.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/jakarta.woff2" crossorigin>
+  <link rel="stylesheet" href="/fonts.css">
 
   <!-- Custom CSS -->
   <link rel="stylesheet" href="style.css">
+  <!-- Tailwind compilé (npm run css), après style.css : même ordre de cascade qu'avant -->
+  <link rel="stylesheet" href="/tailwind.css">
 </head>
 
 <body class="bg-noir text-white font-sans antialiased overflow-x-hidden">
@@ -266,14 +243,15 @@
     <div class="md:hidden flex items-center gap-3 pl-4 pr-[68px] min-h-[72px] py-2 text-left" style="padding-top:max(0.5rem,env(safe-area-inset-top))">
       <span class="text-2xl leading-none" aria-hidden="true">🎄</span>
       <span class="leading-snug">
-        <a href="#marche-de-noel" class="block text-[15px]">Marché de Noël &middot; 5 au 27 déc.</a>
+        <a href="#marche-de-noel" class="tap block text-[15px]">Marché de Noël &middot; 5 au 27 déc.</a>
         <span class="block text-sm font-medium text-white/90">Place des Arènes &middot; 11h à 20h</span>
-        <span class="block text-sm font-medium text-white/90">Bûches : <a href="tel:0640389301" data-track="tel_noel" class="underline whitespace-nowrap font-semibold text-white">06 40 38 93 01</a></span>
+        <span class="si-clos block text-sm font-medium text-white/90">Commandes de bûches closes</span>
+        <span class="si-ouvert block text-sm font-medium text-white/90">Bûches jusqu'à ce soir : <a href="tel:0640389301" data-track="tel_noel" class="tap underline whitespace-nowrap font-semibold text-white">06 40 38 93 01</a></span>
       </span>
     </div>
     <!-- Desktop : une ligne -->
     <div class="hidden md:block text-center text-sm px-4 py-2.5">
-      🎄 Du 5 au 27 décembre, <a href="#marche-de-noel" class="underline">marché de Noël de Vias</a>, place des Arènes &middot; Bûches au <a href="tel:0640389301" data-track="tel_noel" class="underline whitespace-nowrap">06 40 38 93 01</a>
+      🎄 Du 5 au 27 décembre, <a href="#marche-de-noel" class="tap underline">marché de Noël de Vias</a>, place des Arènes &middot; <span class="si-clos">Commandes de bûches closes</span><span class="si-ouvert">Bûches jusqu'à ce soir au <a href="tel:0640389301" data-track="tel_noel" class="tap underline whitespace-nowrap">06 40 38 93 01</a></span>
     </div>
   </div>
 
@@ -303,7 +281,7 @@
 
     <!-- Links · centré verticalement, commence sous la navbar -->
     <nav class="flex-1 min-h-0 overflow-y-auto overscroll-contain flex flex-col justify-center px-8 pt-16 pb-4" data-lenis-prevent>
-      <a href="#marche-de-noel" class="mobile-menu-link block py-3.5 border-b border-white/10 text-dore text-xl font-semibold tracking-tight">Marché de Noël</a>
+      <a href="#marche-de-noel" class="tap mobile-menu-link block py-3.5 border-b border-white/10 text-dore text-xl font-semibold tracking-tight">Marché de Noël</a>
       <a href="#creations" class="mobile-menu-link block py-3.5 border-b border-white/10 text-white text-xl font-semibold tracking-tight">Nos produits</a>
       <a href="#commander" class="mobile-menu-link block py-3.5 border-b border-white/10 text-white text-xl font-semibold tracking-tight">Commander</a>
       <a href="#apropos" class="mobile-menu-link block py-3.5 border-b border-white/10 text-white text-xl font-semibold tracking-tight">La boutique</a>
@@ -313,12 +291,12 @@
 
     <!-- Footer infos -->
     <div class="shrink-0 px-8 pt-4 pb-6 border-t border-white/10">
-      <a href="tel:0640389301" data-track="tel_noel" class="flex items-center gap-3 mb-3">
+      <a href="tel:0640389301" data-track="tel_noel" class="tap flex items-center gap-3 mb-3">
         <span class="w-10 h-10 rounded-full bg-dore/15 flex items-center justify-center text-dore text-sm">📞</span>
-        <span class="text-white font-medium text-base">06 40 38 93 01 · Réserver une bûche</span>
+        <span class="text-white font-medium text-base">06 40 38 93 01<span class="si-ouvert"> · Réserver une bûche</span></span>
       </a>
       <p class="text-dore text-sm mb-1">Du 5 au 27 décembre · Marché de Noël de Vias, place des Arènes · 11h à 20h</p>
-      <p class="text-white/40 text-sm">Boutique de Vias Plage fermée, réouverture au printemps</p>
+      <p class="text-white/65 text-sm">Boutique de Vias Plage fermée, réouverture au printemps</p>
     </div>
   </div>
 
@@ -329,6 +307,7 @@
     <canvas id="hero-snow" class="absolute inset-0 w-full h-full z-[5] pointer-events-none" aria-hidden="true"></canvas>
     <div class="hero-video-wrap absolute inset-0">
       <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="assets/img/hero-entremet.webp">
+        <source src="assets/img/hero-video-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
         <source src="assets/img/hero-video.mp4" type="video/mp4">
       </video>
       <!-- Vignette overlay -->
@@ -355,22 +334,22 @@
       </p>
       <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 mt-8 opacity-0" data-hero-anim>
         <a href="#marche-de-noel" class="bg-dore text-noir text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-light transition-colors duration-300">Voir la carte de Noël</a>
-        <a href="https://wa.me/33640389301?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20b%C3%BBche%20de%20No%C3%ABl.%0AB%C3%BBche%20choisie%20%3A%20%0ADate%20de%20retrait%20%3A%20%0ANom%20%3A%20" target="_blank" rel="noopener" data-track="whatsapp" class="inline-flex items-center justify-center gap-2 border border-dore text-dore text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore hover:text-noir transition-colors duration-300"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.78 9.78 0 0 1-1.5-5.22c0-5.41 4.41-9.82 9.83-9.82 2.62 0 5.09 1.02 6.94 2.88a9.75 9.75 0 0 1 2.87 6.95c0 5.42-4.41 9.82-9.83 9.82zm8.36-18.18A11.74 11.74 0 0 0 12.04.17C5.5.17.18 5.49.18 12.03c0 2.09.55 4.13 1.59 5.93L.08 24l6.18-1.62a11.82 11.82 0 0 0 5.78 1.47h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.47-8.39z"/></svg>Réserver une bûche</a>
+        <a href="https://wa.me/33640389301?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20b%C3%BBche%20de%20No%C3%ABl.%0AB%C3%BBche%20choisie%20%3A%20%0ADate%20de%20retrait%20%3A%20%0ANom%20%3A%20" target="_blank" rel="noopener" data-track="whatsapp" class="si-ouvert inline-flex items-center justify-center gap-2 border border-dore text-dore text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore hover:text-noir transition-colors duration-300"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.78 9.78 0 0 1-1.5-5.22c0-5.41 4.41-9.82 9.83-9.82 2.62 0 5.09 1.02 6.94 2.88a9.75 9.75 0 0 1 2.87 6.95c0 5.42-4.41 9.82-9.83 9.82zm8.36-18.18A11.74 11.74 0 0 0 12.04.17C5.5.17.18 5.49.18 12.03c0 2.09.55 4.13 1.59 5.93L.08 24l6.18-1.62a11.82 11.82 0 0 0 5.78 1.47h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.47-8.39z"/></svg>Réserver une bûche</a>
       </div>
-      <p class="text-white/60 text-sm mt-4 opacity-0" data-hero-anim>Vous préférez appeler ? <a href="tel:0640389301" data-track="tel_noel" class="text-dore font-semibold underline underline-offset-4 whitespace-nowrap">06 40 38 93 01</a></p>
+      <p class="text-white/60 text-sm mt-4 opacity-0" data-hero-anim><span class="si-ouvert">Commandes jusqu'à ce soir. Vous préférez appeler ?</span><span class="si-clos">Commandes de bûches closes. Une question ?</span> <a href="tel:0640389301" data-track="tel_noel" class="tap text-dore font-semibold underline underline-offset-4 whitespace-nowrap">06 40 38 93 01</a></p>
 
       <!-- Réseaux sociaux · accès rapide -->
       <div class="flex items-center justify-center gap-7 mt-10 opacity-0" data-hero-anim>
         <!-- Instagram -->
-        <a href="https://instagram.com/lesdelicesdefarinette" target="_blank" rel="noopener" class="text-white/50 hover:text-dore transition-colors drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]" aria-label="Instagram">
+        <a href="https://instagram.com/lesdelicesdefarinette" target="_blank" rel="noopener" class="tap text-white/65 hover:text-dore transition-colors drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]" aria-label="Instagram">
           <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
         </a>
         <!-- Facebook -->
-        <a href="https://www.facebook.com/delicesdefarinette" target="_blank" rel="noopener" class="text-white/50 hover:text-dore transition-colors drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]" aria-label="Facebook">
+        <a href="https://www.facebook.com/delicesdefarinette" target="_blank" rel="noopener" class="tap text-white/65 hover:text-dore transition-colors drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]" aria-label="Facebook">
           <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
         </a>
         <!-- TikTok -->
-        <a href="https://www.tiktok.com/@lesdelicesdefarinette" target="_blank" rel="noopener" class="text-white/50 hover:text-dore transition-colors drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]" aria-label="TikTok">
+        <a href="https://www.tiktok.com/@lesdelicesdefarinette" target="_blank" rel="noopener" class="tap text-white/65 hover:text-dore transition-colors drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]" aria-label="TikTok">
           <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
         </a>
       </div>
@@ -401,25 +380,25 @@
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto mb-14 reveal">
         <div class="bg-noir-light border border-dore/15 rounded-2xl p-5 text-center"><p class="text-dore text-sm font-semibold uppercase tracking-wider mb-1">Retrait</p><p class="text-white text-base">Tous les jours, 11h à 20h, au chalet de Noël</p></div>
-        <div class="bg-noir-light border border-dore/15 rounded-2xl p-5 text-center"><p class="text-dore text-sm font-semibold uppercase tracking-wider mb-1">Bûches</p><p class="text-white text-base">Uniquement sur réservation, au moins 2 jours à l'avance</p><p class="mt-3 bg-dore/15 text-dore text-sm font-semibold rounded-lg px-3 py-2">Pour le réveillon du 24 décembre, commandez au plus tard le 22 décembre</p></div>
-        <a href="tel:0640389301" data-track="tel_noel" class="relative bg-dore text-noir rounded-2xl p-5 text-center hover:bg-dore-light transition-colors"><span class="noel-hat" aria-hidden="true">🎅</span><p class="text-sm font-semibold uppercase tracking-wider mb-1">Commander</p><p class="text-lg font-semibold">06 40 38 93 01</p></a>
+        <div class="bg-noir-light border border-dore/15 rounded-2xl p-5 text-center"><p class="text-dore text-sm font-semibold uppercase tracking-wider mb-1">Bûches</p><p class="text-white text-base">Uniquement sur réservation</p><p class="si-ouvert mt-3 bg-dore/15 text-dore text-sm font-semibold rounded-lg px-3 py-2">Dernier jour pour commander : ce soir, 22 décembre</p><p class="si-clos mt-3 bg-dore/15 text-dore text-sm font-semibold rounded-lg px-3 py-2">Commandes closes depuis le 22 décembre</p></div>
+        <a href="tel:0640389301" data-track="tel_noel" class="relative bg-dore text-noir rounded-2xl p-5 text-center hover:bg-dore-light transition-colors"><span class="noel-hat" aria-hidden="true">🎅</span><p class="si-ouvert text-sm font-semibold uppercase tracking-wider mb-1">Commander</p><p class="si-clos text-sm font-semibold uppercase tracking-wider mb-1">Une question ?</p><p class="text-lg font-semibold">06 40 38 93 01</p></a>
       </div>
       <div class="noel-carte columns-1 md:columns-2 lg:columns-3 gap-6 reveal">
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Bûches</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Bûche Poulain</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/45 text-sm leading-relaxed">Ganache montée chocolat au lait, crémeux noisette, praliné noisette, caramel beurre salé, biscuit noisette, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Casse-noisette</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/45 text-sm leading-relaxed">Mousse framboise/fraise, crémeux cassis/framboise, gélifié framboise, biscuit amande, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">La forêt</span><span class="text-dore font-semibold whitespace-nowrap">35 €</span></div><p class="text-white/45 text-sm leading-relaxed">Ganache montée à la pistache, crémeux pistache, praliné pistache, biscuit pistache, croustillant pistache.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">La passion</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/45 text-sm leading-relaxed">Mousse vanille, crémeux passion, gélifié passion, biscuit amande, croustillant amande.</p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Trompe-l'œil de fêtes</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Clémentine</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Mousse vanille, crémeux clémentine, gélifié clémentine, biscuit amande, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pomme d'amour</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Mousse vanille, insert pomme/caramel beurre salé, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Marron</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Mousse châtaigne, crémeux marrons, biscuit châtaigne, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Noisette</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Ganache montée noisette, praliné noisette, crémeux noisette, biscuit noisette, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain d'épices</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Mousse cannelle, insert pomme/caramel beurre salé, biscuit pain d'épices, croustillant spéculos.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Flocon de neige</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Mousse vanille, insert poire/vanille, biscuit amande, croustillant amande.</p><p class="text-dore/80 text-sm mt-1">Arrive dans quelques jours</p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Oursons guimauve</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Classique</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/45 text-sm leading-relaxed">Chocolat au lait, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Caramel</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/45 text-sm leading-relaxed">Chocolat caramel, cœur caramel beurre salé, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pistache</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/45 text-sm leading-relaxed">Chocolat blanc, praliné pistache, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Framboise</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/45 text-sm leading-relaxed">Chocolat blanc, gélifié framboise, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Coffret 8 oursons</span><span class="text-dore font-semibold whitespace-nowrap">14,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">2 oursons de chaque sorte, ou personnalisable.</p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Viennoiseries</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panettone classique</span><span class="text-dore font-semibold whitespace-nowrap">12,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Raisins secs et orange.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panettone chocolat</span><span class="text-dore font-semibold whitespace-nowrap">13,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">3 chocolats.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Croissant au beurre</span><span class="text-dore font-semibold whitespace-nowrap">1,30 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain au chocolat</span><span class="text-dore font-semibold whitespace-nowrap">1,50 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Cinnamon rolls</span><span class="text-dore font-semibold whitespace-nowrap">3,60 €</span></div><p class="text-white/45 text-sm leading-relaxed">Pâte à brioche, cannelle, glaçage.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini Nutella</span><span class="text-dore font-semibold whitespace-nowrap">4 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Pains spéciaux</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain aux figues</span><span class="text-dore font-semibold whitespace-nowrap">4,20 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain aux noix</span><span class="text-dore font-semibold whitespace-nowrap">4,20 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain châtaigne</span><span class="text-dore font-semibold whitespace-nowrap">4,90 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain au seigle</span><span class="text-dore font-semibold whitespace-nowrap">3,90 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain d'épices</span><span class="text-dore font-semibold whitespace-nowrap">5,90 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Salé</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Trompe-l'œil figues</span><span class="text-dore font-semibold whitespace-nowrap">9,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Mousse de foie gras, confits de figues, pain d'épices.</p><p class="text-dore/80 text-sm mt-1">Arrive dans quelques jours</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini périgourdin</span><span class="text-dore font-semibold whitespace-nowrap">8,50 €</span></div><p class="text-white/45 text-sm leading-relaxed">Magret de canard séché, confit de figues, éclats de noix.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini festif</span><span class="text-dore font-semibold whitespace-nowrap">7,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Jambon de dinde, camembert, confit d'oignons, confit de figues.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini raclette</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Raclette, jambon blanc.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini truffe</span><span class="text-dore font-semibold whitespace-nowrap">7,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Sauce truffe, jambon blanc, emmental.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Croque-monsieur</span><span class="text-dore font-semibold whitespace-nowrap">3,90 €</span></div><p class="text-white/45 text-sm leading-relaxed">Jambon blanc, emmental, béchamel.</p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Boissons</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Lait de poule</span><span class="text-dore font-semibold whitespace-nowrap">3 € / 4 €</span></div><p class="text-white/45 text-sm leading-relaxed">Comme dans les films de Noël américains. Avec ou sans alcool.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Chocolat chaud maison</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/45 text-sm leading-relaxed">Supplément chantilly ou mini marshmallows : +0,50 € chacun.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Bière</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Coca</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Ice tea</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Jus</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Eau</span><span class="text-dore font-semibold whitespace-nowrap">1,50 €</span></div><p class="text-white/45 text-sm leading-relaxed"></p></li></ul></div>
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Bûches</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Bûche Poulain</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/65 text-sm leading-relaxed">Ganache montée chocolat au lait, crémeux noisette, praliné noisette, caramel beurre salé, biscuit noisette, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Casse-noisette</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse framboise/fraise, crémeux cassis/framboise, gélifié framboise, biscuit amande, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">La forêt</span><span class="text-dore font-semibold whitespace-nowrap">35 €</span></div><p class="text-white/65 text-sm leading-relaxed">Ganache montée à la pistache, crémeux pistache, praliné pistache, biscuit pistache, croustillant pistache.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">La passion</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse vanille, crémeux passion, gélifié passion, biscuit amande, croustillant amande.</p></li></ul></div>
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Trompe-l'œil de fêtes</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Clémentine</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse vanille, crémeux clémentine, gélifié clémentine, biscuit amande, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pomme d'amour</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse vanille, insert pomme/caramel beurre salé, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Marron</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse châtaigne, crémeux marrons, biscuit châtaigne, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Noisette</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Ganache montée noisette, praliné noisette, crémeux noisette, biscuit noisette, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain d'épices</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse cannelle, insert pomme/caramel beurre salé, biscuit pain d'épices, croustillant spéculos.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Flocon de neige</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse vanille, insert poire/vanille, biscuit amande, croustillant amande.</p></li></ul></div>
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Oursons guimauve</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Classique</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/65 text-sm leading-relaxed">Chocolat au lait, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Caramel</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/65 text-sm leading-relaxed">Chocolat caramel, cœur caramel beurre salé, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pistache</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/65 text-sm leading-relaxed">Chocolat blanc, praliné pistache, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Framboise</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/65 text-sm leading-relaxed">Chocolat blanc, gélifié framboise, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Coffret 8 oursons</span><span class="text-dore font-semibold whitespace-nowrap">14,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">2 oursons de chaque sorte, ou personnalisable.</p></li></ul></div>
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Viennoiseries</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panettone classique</span><span class="text-dore font-semibold whitespace-nowrap">12,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Raisins secs et orange.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panettone chocolat</span><span class="text-dore font-semibold whitespace-nowrap">13,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">3 chocolats.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Croissant au beurre</span><span class="text-dore font-semibold whitespace-nowrap">1,30 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain au chocolat</span><span class="text-dore font-semibold whitespace-nowrap">1,50 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Cinnamon rolls</span><span class="text-dore font-semibold whitespace-nowrap">3,60 €</span></div><p class="text-white/65 text-sm leading-relaxed">Pâte à brioche, cannelle, glaçage.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini Nutella</span><span class="text-dore font-semibold whitespace-nowrap">4 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li></ul></div>
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Pains spéciaux</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain aux figues</span><span class="text-dore font-semibold whitespace-nowrap">4,20 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain aux noix</span><span class="text-dore font-semibold whitespace-nowrap">4,20 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain châtaigne</span><span class="text-dore font-semibold whitespace-nowrap">4,90 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain au seigle</span><span class="text-dore font-semibold whitespace-nowrap">3,90 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain d'épices</span><span class="text-dore font-semibold whitespace-nowrap">5,90 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li></ul></div>
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Salé</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Trompe-l'œil figues</span><span class="text-dore font-semibold whitespace-nowrap">9,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse de foie gras, confits de figues, pain d'épices.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini périgourdin</span><span class="text-dore font-semibold whitespace-nowrap">8,50 €</span></div><p class="text-white/65 text-sm leading-relaxed">Magret de canard séché, confit de figues, éclats de noix.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini festif</span><span class="text-dore font-semibold whitespace-nowrap">7,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Jambon de dinde, camembert, confit d'oignons, confit de figues.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini raclette</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Raclette, jambon blanc.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini truffe</span><span class="text-dore font-semibold whitespace-nowrap">7,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Sauce truffe, jambon blanc, emmental.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Croque-monsieur</span><span class="text-dore font-semibold whitespace-nowrap">3,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Jambon blanc, emmental, béchamel.</p></li></ul></div>
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Boissons</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Lait de poule</span><span class="text-dore font-semibold whitespace-nowrap">3 € / 4 €</span></div><p class="text-white/65 text-sm leading-relaxed">Comme dans les films de Noël américains. Avec ou sans alcool.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Chocolat chaud maison</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed">Supplément chantilly ou mini marshmallows : +0,50 € chacun.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Bière</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Coca</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Ice tea</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Jus</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Eau</span><span class="text-dore font-semibold whitespace-nowrap">1,50 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li></ul></div>
       </div>
-      <p class="text-center text-white/45 text-sm mt-10">Paiement sur place · Pensez à commander à l'avance pour être sûr d'avoir les produits de votre choix.</p>
+      <p class="text-center text-white/65 text-sm mt-10">Paiement sur place<span class="si-ouvert"> &middot; Commandes de bûches jusqu'à ce soir, 22 décembre</span></p>
       <!-- Marché de Noël 2026 : FAQ bûches, à retirer après le 27 décembre -->
       <div class="max-w-3xl mx-auto mt-14 space-y-3 reveal">
         <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-center mb-6">Vos bûches de Noël à Vias</h3>
-        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Où acheter une bûche de Noël artisanale à Vias ?</summary><p class="text-white/60 text-base leading-relaxed mt-3">Au chalet des Délices de Farinette, au marché de Noël de Vias, place des Arènes, du 5 au 27 décembre 2026, tous les jours de 11h à 20h. Quatre bûches maison : Bûche Poulain, Casse-noisette, La forêt et La passion.</p></details>
+        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Où acheter une bûche de Noël artisanale à Vias ?</summary><p class="text-white/60 text-base leading-relaxed mt-3">Au chalet des Délices de Farinette, au marché de Noël de Vias, place des Arènes, du 5 au 27 décembre 2026, tous les jours de 11h à 20h. Quatre bûches maison, sur commande jusqu'au 22 décembre : Bûche Poulain, Casse-noisette, La forêt et La passion.</p></details>
         <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Quel est le prix des bûches de Noël des Délices de Farinette ?</summary><p class="text-white/60 text-base leading-relaxed mt-3">Les bûches coûtent 32 € (Bûche Poulain, Casse-noisette, La passion) et 35 € (La forêt, à la pistache). Les trompe-l'œil de fêtes sont à 6,90 € pièce.</p></details>
-        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Jusqu'à quand commander sa bûche pour Noël ?</summary><p class="text-white/60 text-base leading-relaxed mt-3">Les bûches se réservent au moins 48 heures à l'avance au 06 40 38 93 01. Pour le réveillon du 24 décembre, commandez au plus tard le 22 décembre. Retrait au chalet, paiement sur place.</p></details>
+        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Jusqu'à quand commander sa bûche pour Noël ?</summary><p class="text-white/60 text-base leading-relaxed mt-3">Les commandes de bûches sont prises jusqu'au 22 décembre 2026 inclus, au 06 40 38 93 01. Après cette date, elles sont closes. Retrait au chalet, paiement sur place.</p></details>
       </div>
 
     </div>
@@ -443,7 +422,7 @@
             <img src="assets/img/hero-entremet.webp" alt="Entremets trompe-l'œil façon fruits" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy">
           </div>
           <h3 class="font-serif italic text-xl md:text-2xl font-semibold mb-2">Entremets trompe-l'œil</h3>
-          <p class="text-white/40 text-base">Fraise, mangue, citron, pistache · enrobage velours flocké</p>
+          <p class="text-white/65 text-base">Fraise, mangue, citron, pistache · enrobage velours flocké</p>
         </div>
 
         <!-- Boissons -->
@@ -455,7 +434,7 @@
             </picture>
           </div>
           <h3 class="font-serif italic text-xl md:text-2xl font-semibold mb-2">Boissons Healthy</h3>
-          <p class="text-white/40 text-base">Ube Latte, Matcha Latte, Ice Latte : des saveurs uniques</p>
+          <p class="text-white/65 text-base">Ube Latte, Matcha Latte, Ice Latte : des saveurs uniques</p>
         </div>
 
         <!-- Petit-déjeuner -->
@@ -464,7 +443,7 @@
             <img src="assets/img/petit-dejeuner.webp" alt="Petit-déjeuner croissants et café" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy">
           </div>
           <h3 class="font-serif italic text-xl md:text-2xl font-semibold mb-2">Petit-déjeuner</h3>
-          <p class="text-white/40 text-base">Viennoiseries fraîches, formules gourmandes chaque matin</p>
+          <p class="text-white/65 text-base">Viennoiseries fraîches, formules gourmandes chaque matin</p>
         </div>
 
         <!-- Boulangerie -->
@@ -476,7 +455,7 @@
             </picture>
           </div>
           <h3 class="font-serif italic text-xl md:text-2xl font-semibold mb-2">Pain & Boulangerie</h3>
-          <p class="text-white/40 text-base">Pain maison, tradition, salés, cuits sur place tous les jours</p>
+          <p class="text-white/65 text-base">Pain maison, tradition, salés, cuits sur place tous les jours</p>
         </div>
       </div>
     </div>
@@ -495,16 +474,17 @@
 
     <div class="relative max-w-7xl mx-auto px-6">
       <div class="text-center max-w-xl mx-auto reveal">
-        <p class="font-script text-dore-dark text-xl md:text-2xl mb-3">Click <a href="/commander.html" class="text-inherit no-underline" style="cursor:default">&amp;</a> Collect</p>
+        <p class="font-script text-dore-encre text-xl md:text-2xl mb-3">Bûches <a href="/commander.html" class="text-inherit no-underline" style="cursor:default" tabindex="-1" aria-label="Commande en ligne">&amp;</a> fêtes</p>
         <!-- Marché de Noël 2026 : à retirer après le 27 décembre (remettre le teaser « Commande en ligne ») -->
         <h2 class="font-serif italic text-[clamp(32px,5vw,60px)] font-semibold tracking-[-1px] text-chocolat">
-          Réservez votre bûche
+          <span class="si-ouvert">Réservez votre bûche</span><span class="si-clos">Commandes closes, merci !</span>
         </h2>
         <div class="w-16 h-[1px] bg-dore/40 mx-auto mt-6 mb-8"></div>
-        <p class="text-chocolat/70 text-lg leading-relaxed mb-3">Au moins 48h à l'avance, sur WhatsApp ou au <a href="tel:0640389301" data-track="tel_noel" class="text-dore-dark font-semibold hover:text-dore transition-colors">06 40 38 93 01</a>.</p>
-        <p class="text-chocolat font-semibold text-base mb-3">Pour le 24, au plus tard le 22 décembre.</p>
-        <p class="text-chocolat/60 text-base mb-8">Retrait au chalet, paiement sur place.</p>
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3"><a href="https://wa.me/33640389301?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20b%C3%BBche%20de%20No%C3%ABl.%0AB%C3%BBche%20choisie%20%3A%20%0ADate%20de%20retrait%20%3A%20%0ANom%20%3A%20" target="_blank" rel="noopener" data-track="whatsapp" class="inline-flex items-center justify-center gap-2 bg-chocolat text-creme text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-dark transition-colors"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.78 9.78 0 0 1-1.5-5.22c0-5.41 4.41-9.82 9.83-9.82 2.62 0 5.09 1.02 6.94 2.88a9.75 9.75 0 0 1 2.87 6.95c0 5.42-4.41 9.82-9.83 9.82zm8.36-18.18A11.74 11.74 0 0 0 12.04.17C5.5.17.18 5.49.18 12.03c0 2.09.55 4.13 1.59 5.93L.08 24l6.18-1.62a11.82 11.82 0 0 0 5.78 1.47h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.47-8.39z"/></svg>Réserver une bûche</a><a href="tel:0640389301" data-track="tel_noel" class="inline-flex items-center justify-center border border-chocolat text-chocolat text-base font-semibold px-8 py-3.5 rounded-full hover:bg-chocolat hover:text-creme transition-colors">Appeler le 06 40 38 93 01</a></div>
+        <p class="si-ouvert text-chocolat/70 text-lg leading-relaxed mb-3">Sur WhatsApp ou au <a href="tel:0640389301" data-track="tel_noel" class="tap text-dore-encre font-semibold hover:text-dore transition-colors">06 40 38 93 01</a>.</p>
+        <p class="si-ouvert text-chocolat font-semibold text-base mb-3">Dernier jour pour commander : ce soir, 22 décembre.</p>
+        <p class="si-clos text-chocolat/70 text-lg leading-relaxed mb-3">Vous avez réservé ? On vous attend au chalet, place des Arènes.</p>
+        <p class="text-chocolat/75 text-base mb-8">Retrait au chalet, paiement sur place.</p>
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3"><a href="https://wa.me/33640389301?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20b%C3%BBche%20de%20No%C3%ABl.%0AB%C3%BBche%20choisie%20%3A%20%0ADate%20de%20retrait%20%3A%20%0ANom%20%3A%20" target="_blank" rel="noopener" data-track="whatsapp" class="si-ouvert inline-flex items-center justify-center gap-2 bg-chocolat text-creme text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-dark transition-colors"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.78 9.78 0 0 1-1.5-5.22c0-5.41 4.41-9.82 9.83-9.82 2.62 0 5.09 1.02 6.94 2.88a9.75 9.75 0 0 1 2.87 6.95c0 5.42-4.41 9.82-9.83 9.82zm8.36-18.18A11.74 11.74 0 0 0 12.04.17C5.5.17.18 5.49.18 12.03c0 2.09.55 4.13 1.59 5.93L.08 24l6.18-1.62a11.82 11.82 0 0 0 5.78 1.47h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.47-8.39z"/></svg>Réserver une bûche</a><a href="tel:0640389301" data-track="tel_noel" class="inline-flex items-center justify-center border border-chocolat text-chocolat text-base font-semibold px-8 py-3.5 rounded-full hover:bg-chocolat hover:text-creme transition-colors">Appeler le 06 40 38 93 01</a></div>
       </div>
     </div>
   </section>
@@ -534,7 +514,7 @@
 
         <!-- Texte -->
         <div class="lg:col-span-5 reveal">
-          <p class="font-script text-dore-dark text-xl md:text-2xl mb-3">Depuis Vias Plage</p>
+          <p class="font-script text-dore-encre text-xl md:text-2xl mb-3">Depuis Vias Plage</p>
           <h2 class="font-serif italic text-[clamp(32px,4vw,52px)] font-semibold tracking-[-1px] mb-8 text-chocolat">
             La Boutique
           </h2>
@@ -544,7 +524,7 @@
               <span class="text-2xl mt-0.5">🕐</span>
               <div>
                 <h3 class="font-serif italic text-xl font-semibold mb-1 text-chocolat">Ouvert 7 jours sur 7 en saison</h3>
-                <p class="text-chocolat/60 text-base leading-relaxed">De 7h à 19h, tout l'été (fermé l'hiver, réouverture au printemps). Pain frais et viennoiseries chaque matin de vos vacances.</p>
+                <p class="text-chocolat/75 text-base leading-relaxed">De 7h à 19h, tout l'été (fermé l'hiver, réouverture au printemps). Pain frais et viennoiseries chaque matin de vos vacances.</p>
               </div>
             </div>
 
@@ -555,7 +535,7 @@
               <span class="text-2xl mt-0.5">🤲</span>
               <div>
                 <h3 class="font-serif italic text-xl font-semibold mb-1 text-chocolat">Fabrication artisanale</h3>
-                <p class="text-chocolat/60 text-base leading-relaxed">Chaque entremet est réalisé entièrement à la main. Enrobage velours flocké, inserts maison, zéro industriel.</p>
+                <p class="text-chocolat/75 text-base leading-relaxed">Chaque entremet est réalisé entièrement à la main. Enrobage velours flocké, inserts maison, zéro industriel.</p>
               </div>
             </div>
 
@@ -566,7 +546,7 @@
               <span class="text-2xl mt-0.5">👨‍🍳</span>
               <div>
                 <h3 class="font-serif italic text-xl font-semibold mb-1 text-chocolat">Tout fait sur place</h3>
-                <p class="text-chocolat/60 text-base leading-relaxed">Du pain aux entremets, en passant par nos boissons healthy : tout est préparé dans notre atelier.</p>
+                <p class="text-chocolat/75 text-base leading-relaxed">Du pain aux entremets, en passant par nos boissons healthy : tout est préparé dans notre atelier.</p>
               </div>
             </div>
           </div>
@@ -589,7 +569,7 @@
         <p class="text-white/60 text-lg leading-relaxed mb-4">
           Derrière chaque entremet trompe-l'œil, une patience, un tour de main, des heures de travail.
         </p>
-        <p class="text-white/40 text-base leading-relaxed">
+        <p class="text-white/65 text-base leading-relaxed">
           Toutes nos créations sont préparées sur place, à Vias Plage, du pétrissage du pain au glaçage de la dernière pièce.
         </p>
       </div>
@@ -598,19 +578,19 @@
       <div class="flex gap-5 overflow-x-auto snap-x snap-mandatory pb-4 -mx-6 px-6 md:mx-auto md:px-0 md:grid md:grid-cols-3 md:gap-8 md:overflow-visible md:pb-0 md:max-w-4xl atelier-videos">
         <div class="reveal snap-center shrink-0 w-[72%] sm:w-[45%] md:w-auto">
           <div class="relative rounded-[32px] overflow-hidden border border-dore/15 shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
-            <video src="assets/img/atelier-vertical.mp4" autoplay muted loop playsinline preload="metadata" class="w-full h-auto block" aria-label="Dans l'atelier : création d'un entremet trompe-l'œil"></video>
+            <video data-src="assets/img/atelier-vertical.mp4" poster="assets/img/atelier-vertical-poster.webp" width="720" height="1280" muted loop playsinline preload="none" class="w-full h-auto block" aria-label="Dans l'atelier : création d'un entremet trompe-l'œil"></video>
             <div class="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/5 rounded-[32px]"></div>
           </div>
         </div>
         <div class="reveal snap-center shrink-0 w-[72%] sm:w-[45%] md:w-auto">
           <div class="relative rounded-[32px] overflow-hidden border border-dore/15 shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
-            <video src="assets/img/atelier-vertical-2.mp4" autoplay muted loop playsinline preload="metadata" class="w-full h-auto block" aria-label="Dans l'atelier : façonnage à la main"></video>
+            <video data-src="assets/img/atelier-vertical-2.mp4" poster="assets/img/atelier-vertical-2-poster.webp" width="720" height="1280" muted loop playsinline preload="none" class="w-full h-auto block" aria-label="Dans l'atelier : façonnage à la main"></video>
             <div class="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/5 rounded-[32px]"></div>
           </div>
         </div>
         <div class="reveal snap-center shrink-0 w-[72%] sm:w-[45%] md:w-auto">
           <div class="relative rounded-[32px] overflow-hidden border border-dore/15 shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
-            <video src="assets/img/atelier-vertical-3.mp4" autoplay muted loop playsinline preload="metadata" class="w-full h-auto block" aria-label="Dans l'atelier : finition velours d'un entremet"></video>
+            <video data-src="assets/img/atelier-vertical-3.mp4" poster="assets/img/atelier-vertical-3-poster.webp" width="720" height="1280" muted loop playsinline preload="none" class="w-full h-auto block" aria-label="Dans l'atelier : finition velours d'un entremet"></video>
             <div class="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/5 rounded-[32px]"></div>
           </div>
         </div>
@@ -618,7 +598,7 @@
 
       <!-- Lien TikTok -->
       <div class="reveal text-center mt-12">
-        <a href="https://www.tiktok.com/@lesdelicesdefarinette" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-dore hover:text-dore-light transition-colors text-base font-medium">
+        <a href="https://www.tiktok.com/@lesdelicesdefarinette" target="_blank" rel="noopener" class="tap inline-flex items-center gap-2 text-dore hover:text-dore-light transition-colors text-base font-medium">
           <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
           Suivez les coulisses sur TikTok
         </a>
@@ -632,12 +612,12 @@
     <div class="max-w-5xl mx-auto px-6">
       <!-- Note Google -->
       <div class="text-center mb-10 reveal">
-        <a href="https://g.page/r/CYzqfegYlZ1DEAE/review" target="_blank" rel="noopener" class="inline-flex items-center gap-3 hover:opacity-80 transition-opacity">
+        <a href="https://g.page/r/CYzqfegYlZ1DEAE/review" target="_blank" rel="noopener" class="tap inline-flex items-center gap-3 hover:opacity-80 transition-opacity">
           <div id="avis-stars" class="relative inline-block text-lg leading-none" aria-label="4,3 sur 5">
             <div class="text-white/20 tracking-[0.1em]">★★★★★</div>
             <div id="avis-stars-fill" class="absolute inset-0 text-dore tracking-[0.1em] overflow-hidden" style="width:86%">★★★★★</div>
           </div>
-          <span id="avis-note" class="text-white/50 text-base font-medium">4,3 sur Google · 115 avis</span>
+          <span id="avis-note" class="text-white/65 text-base font-medium">4,3 sur Google · 115 avis</span>
         </a>
       </div>
 
@@ -645,26 +625,26 @@
       <div id="avis-cards" class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
         <blockquote class="bg-white/[0.03] border border-white/5 rounded-2xl p-6">
           <div class="flex items-center gap-0.5 text-dore text-xs mb-3">★★★★★</div>
-          <p class="text-white/40 text-sm leading-relaxed italic mb-4">"Sans aucun doute, les meilleures pâtisseries de Vias ! Large choix de pâtisseries, pains, boissons, personnel très accueillant. Je recommande les yeux fermés"</p>
-          <footer class="text-white/25 text-xs">Mallaury V.</footer>
+          <p class="text-white/65 text-sm leading-relaxed italic mb-4">"Sans aucun doute, les meilleures pâtisseries de Vias ! Large choix de pâtisseries, pains, boissons, personnel très accueillant. Je recommande les yeux fermés"</p>
+          <footer class="text-white/65 text-sm">Mallaury V.</footer>
         </blockquote>
 
         <blockquote class="bg-white/[0.03] border border-white/5 rounded-2xl p-6">
           <div class="flex items-center gap-0.5 text-dore text-xs mb-3">★★★★★</div>
-          <p class="text-white/40 text-sm leading-relaxed italic mb-4">"Viennoiseries, pâtisseries, pains, tout est bon ici ! On peut même y prendre une petite collation. Un vrai artisan boulanger."</p>
-          <footer class="text-white/25 text-xs">Nicolas L.</footer>
+          <p class="text-white/65 text-sm leading-relaxed italic mb-4">"Viennoiseries, pâtisseries, pains, tout est bon ici ! On peut même y prendre une petite collation. Un vrai artisan boulanger."</p>
+          <footer class="text-white/65 text-sm">Nicolas L.</footer>
         </blockquote>
 
         <blockquote class="bg-white/[0.03] border border-white/5 rounded-2xl p-6">
           <div class="flex items-center gap-0.5 text-dore text-xs mb-3">★★★★★</div>
-          <p class="text-white/40 text-sm leading-relaxed italic mb-4">"Du très bon pain même avec des températures caniculaires. Félicitations à toute l'équipe !"</p>
-          <footer class="text-white/25 text-xs">Alain P.</footer>
+          <p class="text-white/65 text-sm leading-relaxed italic mb-4">"Du très bon pain même avec des températures caniculaires. Félicitations à toute l'équipe !"</p>
+          <footer class="text-white/65 text-sm">Alain P.</footer>
         </blockquote>
       </div>
 
       <!-- Lien discret -->
       <div class="text-center mt-8 reveal">
-        <a href="https://g.page/r/CYzqfegYlZ1DEAE/review" target="_blank" rel="noopener" class="text-white/20 text-sm hover:text-dore transition-colors">
+        <a href="https://g.page/r/CYzqfegYlZ1DEAE/review" target="_blank" rel="noopener" class="tap text-white/65 text-sm hover:text-dore transition-colors">
           Voir tous les avis →
         </a>
       </div>
@@ -697,28 +677,28 @@
         <a href="https://g.page/r/CYzqfegYlZ1DEAE/review" target="_blank" rel="noopener" class="cta-card group block bg-noir-light border border-white/5 rounded-2xl p-8 text-center hover:border-dore/30 transition-all duration-500">
           <span class="text-3xl block mb-5">⭐</span>
           <h3 class="font-serif italic text-xl font-semibold mb-2">Laisser un avis</h3>
-          <p class="text-white/30 text-sm">Partagez votre expérience sur Google</p>
+          <p class="text-white/65 text-sm">Partagez votre expérience sur Google</p>
         </a>
 
         <!-- Instagram -->
         <a href="https://instagram.com/lesdelicesdefarinette" target="_blank" rel="noopener" class="cta-card group block bg-noir-light border border-white/5 rounded-2xl p-8 text-center hover:border-dore/30 transition-all duration-500">
           <span class="text-3xl block mb-5">📸</span>
           <h3 class="font-serif italic text-xl font-semibold mb-2">Instagram</h3>
-          <p class="text-white/30 text-sm">@lesdelicesdefarinette</p>
+          <p class="text-white/65 text-sm">@lesdelicesdefarinette</p>
         </a>
 
         <!-- TikTok -->
         <a href="https://www.tiktok.com/@lesdelicesdefarinette" target="_blank" rel="noopener" class="cta-card group block bg-noir-light border border-white/5 rounded-2xl p-8 text-center hover:border-dore/30 transition-all duration-500">
           <span class="text-3xl block mb-5">🎬</span>
           <h3 class="font-serif italic text-xl font-semibold mb-2">TikTok</h3>
-          <p class="text-white/30 text-sm">Les coulisses de l'atelier</p>
+          <p class="text-white/65 text-sm">Les coulisses de l'atelier</p>
         </a>
 
         <!-- Commander -->
         <a href="tel:0640389301" data-track="tel_noel" class="cta-card relative group block bg-noir-light border border-white/5 rounded-2xl p-8 text-center hover:border-dore/30 transition-all duration-500"><span class="noel-hat" aria-hidden="true">🎅</span>
           <span class="text-3xl block mb-5">📞</span>
-          <h3 class="font-serif italic text-xl font-semibold mb-2">Commander</h3>
-          <p class="text-white/30 text-sm">Bûches au 06 40 38 93 01</p>
+          <h3 class="font-serif italic text-xl font-semibold mb-2"><span class="si-ouvert">Commander</span><span class="si-clos">Nous appeler</span></h3>
+          <p class="text-white/65 text-sm">06 40 38 93 01</p>
         </a>
       </div>
     </div>
@@ -730,7 +710,7 @@
 
     <div class="relative max-w-7xl mx-auto px-6">
       <div class="text-center mb-14 reveal">
-        <p class="font-script text-dore-dark text-xl md:text-2xl mb-3">Rendez-nous visite</p>
+        <p class="font-script text-dore-encre text-xl md:text-2xl mb-3">Rendez-nous visite</p>
         <h2 class="font-serif italic text-[clamp(32px,5vw,52px)] font-semibold tracking-[-1px] text-chocolat">
           Nous trouver
         </h2>
@@ -740,9 +720,9 @@
       <div class="reveal max-w-3xl mx-auto mb-12 bg-noir text-white rounded-2xl p-6 md:p-8 border border-dore/30 text-center">
         <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-dore mb-3">Décembre : marché de Noël de Vias</h3>
         <p class="text-white/80 text-base leading-relaxed">Place des Arènes · Du 5 au 27 décembre · Tous les jours de 11h à 20h</p>
-        <a href="tel:0640389301" data-track="tel_noel" class="inline-block mt-5 bg-dore text-noir text-base font-semibold px-7 py-3 rounded-full hover:bg-dore-light transition-colors">Bûches au 06 40 38 93 01</a>
+        <a href="tel:0640389301" data-track="tel_noel" class="inline-block mt-5 bg-dore text-noir text-base font-semibold px-7 py-3 rounded-full hover:bg-dore-light transition-colors"><span class="si-ouvert">Bûches au </span>06 40 38 93 01</a>
       </div>
-      <p class="text-center text-chocolat/60 text-base mb-6">Boutique de Vias Plage <span class="text-dore-dark font-medium">· fermée jusqu'au printemps</span></p>
+      <p class="text-center text-chocolat/75 text-base mb-6">Boutique de Vias Plage <span class="text-dore-encre font-medium">· fermée jusqu'au printemps</span></p>
 
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
         <!-- Map -->
@@ -761,8 +741,8 @@
               <span class="text-xl mt-0.5">📍</span>
               <div>
                 <h3 class="font-serif italic text-lg font-semibold mb-1 text-chocolat">Adresse de la boutique</h3>
-                <p class="text-chocolat/50 text-base">Avenue de la Méditerranée<br>Vias Plage, 34450</p>
-                <a href="https://www.google.com/maps/dir/?api=1&destination=Les+D%C3%A9lices+de+Farinette%2C+Avenue+de+la+M%C3%A9diterran%C3%A9e%2C+34450+Vias" target="_blank" rel="noopener" data-track="itineraire" class="inline-flex items-center gap-2 mt-3 text-dore-dark font-medium text-base hover:text-dore transition-colors">Itinéraire &rarr;</a>
+                <p class="text-chocolat/75 text-base">Avenue de la Méditerranée<br>Vias Plage, 34450</p>
+                <a href="https://www.google.com/maps/dir/?api=1&destination=Les+D%C3%A9lices+de+Farinette%2C+Avenue+de+la+M%C3%A9diterran%C3%A9e%2C+34450+Vias" target="_blank" rel="noopener" data-track="itineraire" class="tap inline-flex items-center gap-2 mt-3 text-dore-encre font-medium text-base hover:text-dore transition-colors">Itinéraire &rarr;</a>
               </div>
             </div>
           </div>
@@ -772,7 +752,7 @@
               <span class="text-xl mt-0.5">🕐</span>
               <div>
                 <h3 class="font-serif italic text-lg font-semibold mb-1 text-chocolat">Horaires</h3>
-                <p class="text-chocolat/50 text-base"><span class="text-dore-dark font-medium">Du 5 au 27 décembre : chalet du marché de Noël de Vias, place des Arènes, tous les jours de 11h à 20h</span><br>Boutique fermée jusqu'au printemps<br>En saison : 7j/7, de 7h à 19h</p>
+                <p class="text-chocolat/75 text-base"><span class="text-dore-encre font-medium">Du 5 au 27 décembre : chalet du marché de Noël de Vias, place des Arènes, tous les jours de 11h à 20h</span><br>Boutique fermée jusqu'au printemps<br>En saison : 7j/7, de 7h à 19h</p>
               </div>
             </div>
           </div>
@@ -782,8 +762,8 @@
               <span class="text-xl mt-0.5">📞</span>
               <div>
                 <h3 class="font-serif italic text-lg font-semibold mb-1 text-chocolat">Téléphone</h3>
-                <a href="tel:0467217659" class="text-dore-dark font-medium text-base hover:text-dore transition-colors">04 67 21 76 59</a>
-                <p class="text-chocolat/50 text-sm mt-1">Boutique fermée jusqu'au printemps. Bûches : <a href="tel:0640389301" data-track="tel_noel" class="text-dore-dark font-medium">06 40 38 93 01</a></p>
+                <a href="tel:0467217659" class="tap text-dore-encre font-medium text-base hover:text-dore transition-colors">04 67 21 76 59</a>
+                <p class="text-chocolat/75 text-sm mt-1">Boutique fermée jusqu'au printemps. En décembre : <a href="tel:0640389301" data-track="tel_noel" class="tap text-dore-encre font-medium">06 40 38 93 01</a></p>
               </div>
             </div>
           </div>
@@ -801,22 +781,22 @@
       <div class="flex flex-col items-center gap-6 text-center">
         <img src="assets/img/logo-banniere.svg" alt="Les Délices de Farinette" class="h-7 w-auto mx-auto mb-2">
         <p class="font-script text-dore text-lg">Boulangerie &middot; Pâtisserie artisanale</p>
-        <address class="not-italic text-white/30 text-sm leading-relaxed">
+        <address class="not-italic text-white/65 text-sm leading-relaxed">
           Avenue de la Méditerranée, 34450 Vias Plage<br>
-          Boutique fermée jusqu'au printemps<br>Décembre : marché de Noël de Vias, place des Arènes &middot; <a href="tel:0640389301" data-track="tel_noel" class="hover:text-dore transition-colors">06 40 38 93 01</a>
+          Boutique fermée jusqu'au printemps<br>Décembre : marché de Noël de Vias, place des Arènes &middot; <a href="tel:0640389301" data-track="tel_noel" class="tap hover:text-dore transition-colors">06 40 38 93 01</a>
         </address>
 
         <div class="flex items-center gap-6 mt-2">
           <!-- Instagram -->
-          <a href="https://instagram.com/lesdelicesdefarinette" target="_blank" rel="noopener" class="text-white/30 hover:text-dore transition-colors" aria-label="Instagram">
+          <a href="https://instagram.com/lesdelicesdefarinette" target="_blank" rel="noopener" class="tap text-white/65 hover:text-dore transition-colors" aria-label="Instagram">
             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
           </a>
           <!-- Facebook -->
-          <a href="https://www.facebook.com/delicesdefarinette" target="_blank" rel="noopener" class="text-white/30 hover:text-dore transition-colors" aria-label="Facebook">
+          <a href="https://www.facebook.com/delicesdefarinette" target="_blank" rel="noopener" class="tap text-white/65 hover:text-dore transition-colors" aria-label="Facebook">
             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
           </a>
           <!-- TikTok -->
-          <a href="https://www.tiktok.com/@lesdelicesdefarinette" target="_blank" rel="noopener" class="text-white/30 hover:text-dore transition-colors" aria-label="TikTok">
+          <a href="https://www.tiktok.com/@lesdelicesdefarinette" target="_blank" rel="noopener" class="tap text-white/65 hover:text-dore transition-colors" aria-label="TikTok">
             <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
           </a>
         </div>
@@ -825,12 +805,12 @@
       <div class="mt-10 pt-6 text-center">
         <div class="w-full h-[1px] bg-gradient-to-r from-transparent via-white/5 to-transparent mb-6"></div>
         <div class="flex items-center justify-center gap-5 mb-4 text-sm">
-          <a href="/mentions-legales.html" class="text-white/25 hover:text-dore transition-colors">Mentions légales</a>
-          <span class="text-white/10">&middot;</span>
-          <a href="/cgv.html" class="text-white/25 hover:text-dore transition-colors">CGV</a>
+          <a href="/mentions-legales.html" class="tap text-white/65 hover:text-dore transition-colors">Mentions légales</a>
+          <span class="text-white/30">&middot;</span>
+          <a href="/cgv.html" class="tap text-white/65 hover:text-dore transition-colors">CGV</a>
         </div>
-        <p class="text-white/15 text-xs">&copy; 2026 Les Délices de Farinette. Tous droits réservés.</p>
-        <a href="https://paper34.fr" target="_blank" rel="noopener" title="Studio graphique Paper34 à Agde" class="inline-flex items-center gap-2 mt-3 text-white/20 hover:text-white/40 transition-colors">
+        <p class="text-white/65 text-xs">&copy; 2026 Les Délices de Farinette. Tous droits réservés.</p>
+        <a href="https://paper34.fr" target="_blank" rel="noopener" title="Studio graphique Paper34 à Agde" class="tap inline-flex items-center gap-2 mt-3 text-white/65 hover:text-white transition-colors">
           <span class="text-xs">Réalisé par</span>
           <img src="assets/img/logo-paper34-blanc.svg" alt="Paper34" class="h-3 w-auto opacity-60">
         </a>
@@ -839,9 +819,9 @@
   </footer>
 
   <!-- ========== SCRIPTS ========== -->
-  <script defer src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
-  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script defer src="/assets/js/lenis.min.js"></script>
+  <script defer src="/assets/js/gsap.min.js"></script>
+  <script defer src="/assets/js/ScrollTrigger.min.js"></script>
   <script defer src="main.js"></script>
   <script defer src="noel.js"></script>
 

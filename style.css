@@ -4,6 +4,7 @@
    ======================================== */
 
 /* --- Smooth scroll base --- */
+:root { color-scheme: light only; }
 html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
@@ -305,4 +306,16 @@ html.menu-open body {
 }
 html.menu-open body > *:not(#navbar):not(#mobile-menu) {
   visibility: hidden;
+}
+
+/* --- Zone tactile de 44 px sur les petits liens, sans toucher à la mise en page --- */
+.tap { position: relative; }
+.tap::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: max(100%, 44px);
+  height: 44px;
+  transform: translate(-50%, -50%);
 }

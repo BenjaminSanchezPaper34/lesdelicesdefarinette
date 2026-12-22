@@ -41,7 +41,7 @@ function updateCart() {
   // Items list
   cartItems.innerHTML = '';
   if (totalQty === 0) {
-    cartItems.innerHTML = '<p class="text-chocolat/40 text-center py-8 text-base">Votre panier est vide</p>';
+    cartItems.innerHTML = '<p class="text-chocolat/75 text-center py-8 text-base">Votre panier est vide</p>';
     return;
   }
 
@@ -52,7 +52,7 @@ function updateCart() {
     row.innerHTML = `
       <div class="flex-1 mr-4">
         <p class="font-serif italic text-base font-semibold text-chocolat">${item.name}</p>
-        <p class="text-chocolat/40 text-sm">${formatPrice(item.unitPrice)} / pi\u00e8ce</p>
+        <p class="text-chocolat/75 text-sm">${formatPrice(item.unitPrice)} / pi\u00e8ce</p>
       </div>
       <div class="flex items-center gap-2">
         <button class="drawer-minus w-8 h-8 rounded-full border border-chocolat/20 text-chocolat flex items-center justify-center hover:bg-chocolat hover:text-creme transition-colors" data-price="${priceId}">\u2212</button>

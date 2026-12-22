@@ -232,8 +232,8 @@ document.addEventListener('click', (e) => {
           (r) => `
         <blockquote class="bg-white/[0.03] border border-white/5 rounded-2xl p-6">
           <div class="flex items-center gap-0.5 text-dore text-xs mb-3">★★★★★</div>
-          <p class="text-white/40 text-sm leading-relaxed italic mb-4">"${esc(r.text)}"</p>
-          <footer class="text-white/25 text-xs">${esc(shortName(r.author))}</footer>
+          <p class="text-white/65 text-sm leading-relaxed italic mb-4">"${esc(r.text)}"</p>
+          <footer class="text-white/65 text-sm">${esc(shortName(r.author))}</footer>
         </blockquote>`
         )
         .join('');
@@ -278,3 +278,22 @@ if (scrollContainer) {
   });
 }
 
+
+// ==========================================
+// VIDÉOS ATELIER · chargées et lancées à l'approche, en pause hors écran
+// ==========================================
+(() => {
+  const videos = document.querySelectorAll('.atelier-videos video[data-src]');
+  if (!videos.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(({ target, isIntersecting }) => {
+      if (isIntersecting) {
+        if (!target.src) target.src = target.dataset.src;
+        target.play().catch(() => {});
+      } else {
+        target.pause();
+      }
+    });
+  }, { rootMargin: '300px' });
+  videos.forEach((v) => io.observe(v));
+})();

@@ -32,7 +32,7 @@ module.exports = async (req, res) => {
   const apiKey = process.env.GOOGLE_PLACES_API_KEY;
   if (!apiKey) {
     // Clé absente : le front garde les valeurs statiques du HTML
-    return res.status(503).json({ error: 'API non configurée' });
+    return res.status(200).json({ configured: false });
   }
 
   try {
