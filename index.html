@@ -6,13 +6,21 @@
   <meta name="theme-color" content="#0d0d0d">
   <meta name="color-scheme" content="light only">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <title>Bûches de Noël à Vias · Les Délices de Farinette au marché de Noël, centre-ville</title>
-  <meta name="description" content="Trompe-l'œil et douceurs de fêtes au marché de Noël de Vias, place des Arènes, jusqu'au 27 décembre. 10h à 23h, le 24 jusqu'à 19h, le 25 de 10h à 12h30.">
+  <title>Galette des rois et royaume à Vias Plage · Les Délices de Farinette</title>
+  <meta name="description" content="Galettes des rois dès 8,50 € et royaumes dès 12,90 €, sur commande au 06 40 38 93 01 jusqu'au 9 janvier. Retrait à Vias Plage jusqu'au 10 janvier, 12h.">
   <meta name="keywords" content="boulangerie Vias Plage, pâtisserie Vias, entremets artisanaux Vias Plage, boulangerie artisanale 34450, viennoiseries Vias, pain artisanal Vias Plage, Les Délices de Farinette, pâtisserie Hérault, boulangerie ouverte dimanche Vias, entremet trompe-l'oeil Vias">
   <meta name="robots" content="index, follow">
-  <!-- Marché de Noël 2026 : ferme les commandes de bûches le 23 décembre à 0h (classes si-ouvert / si-clos). À retirer après le 27. -->
-  <script>if (Date.now() >= Date.parse('2026-12-23T00:00:00+01:00')) document.documentElement.classList.add('commandes-closes');</script>
-  <style>html:not(.commandes-closes) .si-clos, html.commandes-closes .si-ouvert { display: none !important; }</style>
+  <!-- Galettes 2027 : trois états automatiques (heure de Paris).
+       si-ouvert : commandes ouvertes · si-clos : du 10 janvier 0h à 12h · si-fetes : les deux · si-hiver : fermeture, dès le 10 janvier 12h.
+       À nettoyer après le 10 janvier (title, meta, og:image, section #galettes). -->
+  <script>(function (d, t) {
+    if (t >= Date.parse('2027-01-10T12:00:00+01:00')) {
+      d.documentElement.classList.add('hiver');
+      d.title = 'Boulangerie pâtisserie à Vias Plage · Les Délices de Farinette';
+      d.querySelector('meta[name="description"]').content = "Boulangerie-pâtisserie artisanale à Vias Plage, fermée pour la saison, réouverture au printemps. Entremets trompe-l'œil, viennoiseries, pain maison.";
+    } else if (t >= Date.parse('2027-01-10T00:00:00+01:00')) d.documentElement.classList.add('commandes-closes');
+  })(document, Date.now());</script>
+  <style>html:not(.commandes-closes) .si-clos, html.commandes-closes .si-ouvert, html.hiver .si-ouvert, html.hiver .si-fetes, html:not(.hiver) .si-hiver { display: none !important; }</style>
   <link rel="canonical" href="https://lesdelicesdefarinette.fr/">
 
   <!-- Favicons -->
@@ -30,12 +38,12 @@
   <meta name="ICBM" content="43.2933038, 3.4170452">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Les Délices de Farinette · Marché de Noël de Vias, du 5 au 27 décembre">
-  <meta property="og:description" content="Trompe-l'œil et douceurs de fêtes au marché de Noël de Vias, place des Arènes, jusqu'au 27 décembre. 10h à 23h, le 24 jusqu'à 19h, le 25 de 10h à 12h30.">
-  <meta property="og:image" content="https://lesdelicesdefarinette.fr/assets/img/hero-entremet.webp">
-  <meta property="og:image:width" content="1600">
-  <meta property="og:image:height" content="1986">
-  <meta property="og:image:alt" content="Entremet trompe-l'œil fraise, Les Délices de Farinette, Vias Plage">
+  <meta property="og:title" content="Galette des rois et royaume à Vias Plage · Les Délices de Farinette">
+  <meta property="og:description" content="Galettes des rois dès 8,50 € et royaumes dès 12,90 €, sur commande au 06 40 38 93 01 jusqu'au 9 janvier. Retrait à Vias Plage jusqu'au 10 janvier, 12h.">
+  <meta property="og:image" content="https://lesdelicesdefarinette.fr/assets/img/og-galettes.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Galettes des rois et couronne, Les Délices de Farinette, Vias Plage">
   <meta property="og:url" content="https://lesdelicesdefarinette.fr/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
@@ -43,9 +51,9 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Les Délices de Farinette · Marché de Noël de Vias, du 5 au 27 décembre">
-  <meta name="twitter:description" content="Trompe-l'œil et douceurs de fêtes au marché de Noël de Vias, place des Arènes, jusqu'au 27 décembre. 10h à 23h, le 24 jusqu'à 19h, le 25 de 10h à 12h30.">
-  <meta name="twitter:image" content="https://lesdelicesdefarinette.fr/assets/img/hero-entremet.webp">
+  <meta name="twitter:title" content="Galette des rois et royaume à Vias Plage · Les Délices de Farinette">
+  <meta name="twitter:description" content="Galettes des rois dès 8,50 € et royaumes dès 12,90 €, sur commande au 06 40 38 93 01 jusqu'au 9 janvier. Retrait à Vias Plage jusqu'au 10 janvier, 12h.">
+  <meta name="twitter:image" content="https://lesdelicesdefarinette.fr/assets/img/og-galettes.jpg">
 
   <!-- Schema.org · LocalBusiness / Bakery (JSON-LD) -->
   <script type="application/ld+json">
@@ -148,7 +156,7 @@
         "name": "Quels sont les horaires d'ouverture de la boulangerie Les Délices de Farinette à Vias Plage ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "La boulangerie-pâtisserie Les Délices de Farinette (« la Farinette » pour les habitués) est fermée depuis le 27 septembre 2026 pour la saison. Réouverture au printemps 2027, avenue de la Méditerranée à Vias Plage (34450). En saison, elle est ouverte 7 jours sur 7 de 7h00 à 19h00. Du 5 au 27 décembre 2026, retrouvez-nous au chalet du marché de Noël de Vias, place des Arènes."
+          "text": "La boulangerie-pâtisserie Les Délices de Farinette (« la Farinette » pour les habitués) est fermée depuis le 27 septembre 2026 pour la saison. Réouverture au printemps 2027, avenue de la Méditerranée à Vias Plage (34450). En saison, elle est ouverte 7 jours sur 7 de 7h00 à 19h00. Jusqu'au 9 janvier 2027, galettes des rois et royaumes sur commande au 06 40 38 93 01."
         }
       },
       {
@@ -164,7 +172,7 @@
         "name": "Peut-on commander des entremets et pâtisseries à l'avance ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Oui, les commandes d'entremets, gâteaux sur mesure et plateaux de viennoiseries se font par téléphone. Pour Noël 2026, les commandes de bûches sont prises jusqu'au 22 décembre inclus, au 06 40 38 93 01. Retrait au chalet du marché de Noël de Vias, place des Arènes, tous les jours de 10h à 23h (le 24 décembre de 10h à 19h, le 25 de 10h à 12h30), paiement sur place."
+          "text": "Oui, les commandes d'entremets, gâteaux sur mesure et plateaux de viennoiseries se font par téléphone. Pour l'Épiphanie 2027, les galettes des rois, les royaumes et les coffrets d'oursons guimauve se commandent au 06 40 38 93 01 jusqu'au 9 janvier inclus. Retrait devant la boulangerie à Vias Plage, jusqu'au 10 janvier à 12h."
         }
       },
       {
@@ -180,48 +188,31 @@
         "name": "La boulangerie est-elle ouverte en hiver ?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Les Délices de Farinette est une boulangerie saisonnière, ouverte principalement en saison estivale. Du 5 au 27 décembre 2026, retrouvez-nous au chalet du marché de Noël de Vias, place des Arènes, tous les jours de 10h à 23h (le 24 décembre de 10h à 19h, le 25 de 10h à 12h30). Réouverture de la boutique de Vias Plage au printemps."
+          "text": "Les Délices de Farinette est une boulangerie saisonnière, ouverte principalement en saison estivale. Exception : des galettes des rois et des royaumes sur commande au 06 40 38 93 01 jusqu'au 9 janvier 2027, avec retrait devant la boulangerie jusqu'au 10 janvier à 12h. Réouverture de la boutique de Vias Plage au printemps."
         }
       },
       {
         "@type": "Question",
-        "name": "Où acheter une bûche de Noël artisanale à Vias ?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Au chalet des Délices de Farinette, au marché de Noël de Vias, place des Arènes, du 5 au 27 décembre 2026, tous les jours de 10h à 23h (le 24 décembre de 10h à 19h, le 25 de 10h à 12h30). Quatre bûches maison, sur commande jusqu'au 22 décembre : Bûche Poulain, Casse-noisette, La forêt et La passion." }
+        "name": "Où trouver une galette des rois artisanale à Vias ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Aux Délices de Farinette, à Vias Plage, uniquement sur commande au 06 40 38 93 01. La boulangerie est fermée pour la saison : le retrait se fait devant la boutique, avenue de la Méditerranée, jusqu'au dimanche 10 janvier 2027 à 12h." }
       },
       {
         "@type": "Question",
-        "name": "Quel est le prix des bûches de Noël des Délices de Farinette ?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Les bûches coûtent 32 € (Bûche Poulain, Casse-noisette, La passion) et 35 € (La forêt, à la pistache). Les trompe-l'œil de fêtes sont à 6,90 € pièce." }
+        "name": "Quel est le prix des galettes des rois et des royaumes ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "La galette des rois coûte 8,50 € pour 4 personnes, 11,50 € pour 6 et 14,50 € pour 8. Le royaume coûte 12,90 € pour 4 personnes, 18,90 € pour 6 et 24,90 € pour 8." }
       },
       {
         "@type": "Question",
-        "name": "Jusqu'à quand commander sa bûche pour Noël ?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Les commandes de bûches sont prises jusqu'au 22 décembre 2026 inclus, au 06 40 38 93 01. Après cette date, elles sont closes. Retrait au chalet, paiement sur place." }
+        "name": "Jusqu'à quand commander sa galette des rois ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Les commandes sont prises par téléphone au 06 40 38 93 01 jusqu'au samedi 9 janvier 2027 inclus, pour un retrait jusqu'au dimanche 10 janvier à 12h." }
       }
     ]
   }
   </script>
 
-  <!-- Schema.org · Event marché de Noël -->
+  <!-- Schema.org · Galettes 2027 -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Event",
-    "name": "Les Délices de Farinette au marché de Noël de Vias",
-    "description": "Bûches, trompe-l'œil de fêtes, oursons guimauve, viennoiseries et pains spéciaux au chalet de Noël. Retrait des commandes tous les jours de 10h à 23h (le 24 décembre de 10h à 19h, le 25 de 10h à 12h30).",
-    "startDate": "2026-12-05T11:00",
-    "endDate": "2026-12-27T23:00",
-    "eventSchedule": [{"@type": "Schedule", "startDate": "2026-12-05", "endDate": "2026-12-22", "repeatFrequency": "P1D", "startTime": "11:00", "endTime": "20:00", "scheduleTimezone": "Europe/Paris"}, {"@type": "Schedule", "startDate": "2026-12-23", "endDate": "2026-12-23", "repeatFrequency": "P1D", "startTime": "10:00", "endTime": "23:00", "scheduleTimezone": "Europe/Paris"}, {"@type": "Schedule", "startDate": "2026-12-24", "endDate": "2026-12-24", "repeatFrequency": "P1D", "startTime": "10:00", "endTime": "19:00", "scheduleTimezone": "Europe/Paris"}, {"@type": "Schedule", "startDate": "2026-12-25", "endDate": "2026-12-25", "repeatFrequency": "P1D", "startTime": "10:00", "endTime": "12:30", "scheduleTimezone": "Europe/Paris"}, {"@type": "Schedule", "startDate": "2026-12-26", "endDate": "2026-12-27", "repeatFrequency": "P1D", "startTime": "10:00", "endTime": "23:00", "scheduleTimezone": "Europe/Paris"}],
-    "eventStatus": "https://schema.org/EventScheduled",
-    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-    "location": { "@type": "Place", "name": "Marché de Noël de Vias, place des Arènes", "address": { "@type": "PostalAddress", "streetAddress": "Place des Arènes", "addressLocality": "Vias", "postalCode": "34450", "addressCountry": "FR" } },
-    "organizer": { "@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr" },
-    "performer": { "@type": "Organization", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr" },
-    "image": "https://lesdelicesdefarinette.fr/assets/img/hero-entremet.webp",
-    "url": "https://lesdelicesdefarinette.fr/#marche-de-noel",
-    "isAccessibleForFree": true,
-    "offers": { "@type": "AggregateOffer", "lowPrice": "2", "highPrice": "35", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://lesdelicesdefarinette.fr/#marche-de-noel", "validFrom": "2026-12-01" }
-  }
+{"@context": "https://schema.org", "@type": "OfferCatalog", "name": "Galettes des rois et royaumes 2027, Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr/#galettes", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Galette des rois, 4 personnes"}, "price": "8.50", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "availabilityEnds": "2027-01-09T23:59:59+01:00", "seller": {"@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr"}}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Galette des rois, 6 personnes"}, "price": "11.50", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "availabilityEnds": "2027-01-09T23:59:59+01:00", "seller": {"@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr"}}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Galette des rois, 8 personnes"}, "price": "14.50", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "availabilityEnds": "2027-01-09T23:59:59+01:00", "seller": {"@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr"}}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Royaume, 4 personnes"}, "price": "12.90", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "availabilityEnds": "2027-01-09T23:59:59+01:00", "seller": {"@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr"}}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Royaume, 6 personnes"}, "price": "18.90", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "availabilityEnds": "2027-01-09T23:59:59+01:00", "seller": {"@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr"}}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Royaume, 8 personnes"}, "price": "24.90", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "availabilityEnds": "2027-01-09T23:59:59+01:00", "seller": {"@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr"}}, {"@type": "Offer", "itemOffered": {"@type": "Product", "name": "Coffret de 8 oursons guimauve"}, "price": "14.90", "priceCurrency": "EUR", "availability": "https://schema.org/PreOrder", "availabilityEnds": "2027-01-09T23:59:59+01:00", "seller": {"@type": "Bakery", "name": "Les Délices de Farinette", "url": "https://lesdelicesdefarinette.fr"}}]}
   </script>
 
   <!-- Fonts -->
@@ -237,21 +228,21 @@
 
 <body class="bg-noir text-white font-sans antialiased overflow-x-hidden">
 
-  <!-- Hivernage 2026-2027 -->
-  <div class="noel-ribbon relative z-[40] text-white font-semibold">
+  <!-- Bannière : galettes, puis fermeture hivernale à partir du 10 janvier 2027 à 12h -->
+  <div class="ribbon relative z-[40] bg-dore text-noir font-semibold">
     <!-- Mobile : deux lignes calées à gauche, la place à droite reste au burger -->
     <div class="md:hidden flex items-center gap-3 pl-4 pr-[68px] min-h-[72px] py-2 text-left" style="padding-top:max(0.5rem,env(safe-area-inset-top))">
-      <span class="text-2xl leading-none" aria-hidden="true">🎄</span>
-      <span class="leading-snug">
-        <a href="#marche-de-noel" class="tap block text-[15px]">Marché de Noël &middot; 5 au 27 déc.</a>
-        <span class="block text-sm font-medium text-white/90">Place des Arènes &middot; 10h à 23h</span>
-        <span class="si-clos block text-sm font-medium text-white/90">24 : 10h à 19h &middot; 25 : 10h à 12h30</span>
-        <span class="si-ouvert block text-sm font-medium text-white/90">Bûches jusqu'à ce soir : <a href="tel:0640389301" data-track="tel_noel" class="tap underline whitespace-nowrap font-semibold text-white">06 40 38 93 01</a></span>
+      <span class="si-fetes text-2xl leading-none" aria-hidden="true">👑</span>
+      <span class="si-fetes leading-snug">
+        <a href="#galettes" class="tap block text-[15px]">Galettes des rois et royaumes</a>
+        <span class="si-ouvert block text-sm font-medium">Sur commande jusqu'au 9&nbsp;janvier</span>
+        <span class="si-clos block text-sm font-medium">Retrait jusqu'au 10 janvier à 12h</span>
       </span>
+      <span class="si-hiver leading-snug text-[15px]">Fermé pour la saison<span class="block text-sm font-medium">Réouverture au printemps</span></span>
     </div>
     <!-- Desktop : une ligne -->
     <div class="hidden md:block text-center text-sm px-4 py-2.5">
-      🎄 Du 5 au 27 décembre, <a href="#marche-de-noel" class="tap underline">marché de Noël de Vias</a>, place des Arènes &middot; <span class="si-clos">10h à 23h &middot; Le 24 : 10h à 19h &middot; Le 25 : 10h à 12h30</span><span class="si-ouvert">Bûches jusqu'à ce soir au <a href="tel:0640389301" data-track="tel_noel" class="tap underline whitespace-nowrap">06 40 38 93 01</a></span>
+      <span class="si-fetes"><span class="mr-2" aria-hidden="true">👑</span><a href="#galettes" class="tap underline">Galettes des rois et royaumes</a> <span class="si-ouvert">sur commande jusqu'au 9&nbsp;janvier au <a href="tel:0640389301" data-track="tel_galettes" class="tap underline whitespace-nowrap">06 40 38 93 01</a></span> &middot; Retrait à Vias Plage jusqu'au 10 janvier à 12h</span><span class="si-hiver">Boutique de Vias Plage fermée pour la saison &middot; Réouverture au printemps</span>
     </div>
   </div>
 
@@ -262,7 +253,7 @@
         <img id="nav-logo" src="assets/img/logo-banniere.svg" alt="Les Délices de Farinette" class="h-6 md:h-7 w-auto opacity-0 transition-opacity duration-500 drop-shadow-[0_2px_8px_rgba(0,0,0,0.6)]">
       </a>
       <div class="hidden md:flex items-center gap-8 text-sm font-medium">
-        <a href="#marche-de-noel" class="nav-link text-dore hover:text-dore-light transition-colors">Marché de Noël</a>
+        <a href="#galettes" class="si-fetes nav-link text-dore hover:text-dore-light transition-colors">Galettes des rois</a>
         <a href="#creations" class="nav-link text-white/60 hover:text-dore transition-colors">Nos produits</a>
         <a href="#commander" class="nav-link text-white/60 hover:text-dore transition-colors">Commander</a>
         <a href="#apropos" class="nav-link text-white/60 hover:text-dore transition-colors">La boutique</a>
@@ -281,7 +272,7 @@
 
     <!-- Links · centré verticalement, commence sous la navbar -->
     <nav class="flex-1 min-h-0 overflow-y-auto overscroll-contain flex flex-col justify-center px-8 pt-16 pb-4" data-lenis-prevent>
-      <a href="#marche-de-noel" class="tap mobile-menu-link block py-3.5 border-b border-white/10 text-dore text-xl font-semibold tracking-tight">Marché de Noël</a>
+      <a href="#galettes" class="si-fetes tap mobile-menu-link block py-3.5 border-b border-white/10 text-dore text-xl font-semibold tracking-tight">Galettes des rois</a>
       <a href="#creations" class="mobile-menu-link block py-3.5 border-b border-white/10 text-white text-xl font-semibold tracking-tight">Nos produits</a>
       <a href="#commander" class="mobile-menu-link block py-3.5 border-b border-white/10 text-white text-xl font-semibold tracking-tight">Commander</a>
       <a href="#apropos" class="mobile-menu-link block py-3.5 border-b border-white/10 text-white text-xl font-semibold tracking-tight">La boutique</a>
@@ -291,11 +282,11 @@
 
     <!-- Footer infos -->
     <div class="shrink-0 px-8 pt-4 pb-6 border-t border-white/10">
-      <a href="tel:0640389301" data-track="tel_noel" class="tap flex items-center gap-3 mb-3">
+      <a href="tel:0640389301" data-track="tel_galettes" class="si-fetes tap flex items-center gap-3 mb-3">
         <span class="w-10 h-10 rounded-full bg-dore/15 flex items-center justify-center text-dore text-sm">📞</span>
-        <span class="text-white font-medium text-base">06 40 38 93 01<span class="si-ouvert"> · Réserver une bûche</span></span>
+        <span class="text-white font-medium text-base">06 40 38 93 01<span class="si-ouvert"> · Commander</span></span>
       </a>
-      <p class="text-dore text-sm mb-1">Du 5 au 27 décembre · Marché de Noël de Vias, place des Arènes · 10h à 23h (le 24 : 10h à 19h, le 25 : 10h à 12h30)</p>
+      <p class="si-fetes text-dore text-sm mb-1">Galettes et royaumes sur commande · Retrait à Vias Plage jusqu'au 10 janvier à 12h</p>
       <p class="text-white/65 text-sm">Boutique de Vias Plage fermée, réouverture au printemps</p>
     </div>
   </div>
@@ -303,8 +294,6 @@
   <!-- ========== HERO · Galerie défilante ========== -->
   <section id="hero" class="relative h-screen flex items-center justify-center overflow-hidden">
     <!-- Video background -->
-    <!-- Marché de Noël 2026 : neige, à retirer après le 27 décembre -->
-    <canvas id="hero-snow" class="absolute inset-0 w-full h-full z-[5] pointer-events-none" aria-hidden="true"></canvas>
     <div class="hero-video-wrap absolute inset-0">
       <video class="w-full h-full object-cover" autoplay muted loop playsinline poster="assets/img/hero-entremet.webp">
         <source src="assets/img/hero-video-mobile.mp4" type="video/mp4" media="(max-width: 767px)">
@@ -320,23 +309,22 @@
       <div class="mb-6 md:mb-8 opacity-0" data-hero-anim>
         <img src="assets/img/logo.svg" alt="Les Délices de Farinette" class="h-20 md:h-36 w-auto mx-auto">
       </div>
-      <!-- Marché de Noël 2026 : à retirer après le 27 décembre -->
       <h1 class="font-serif italic text-white text-[clamp(30px,6vw,56px)] font-semibold leading-[1.1] tracking-[-0.5px] mb-4 opacity-0" data-hero-anim>
-        <span class="sr-only">Les Délices de Farinette, boulangerie-pâtisserie artisanale : </span>Retrouvez-nous au marché de Noël de Vias
+        <span class="sr-only">Les Délices de Farinette, boulangerie-pâtisserie artisanale à Vias Plage : </span><span class="si-fetes">Galettes des rois et royaumes</span><span class="si-hiver">On se retrouve au printemps</span>
       </h1>
       <!-- Filet doré décoratif -->
       <div class="mx-auto w-16 h-[1px] bg-dore mb-4 opacity-0 hero-filet" data-hero-anim></div>
-      <p class="text-dore text-base md:text-lg font-medium opacity-0" data-hero-anim>
-        Jusqu'au 27 décembre &middot; Place des Arènes &middot; De 10h à 23h<br>Le 24 : 10h à 19h &middot; Le 25 : 10h à 12h30
+      <p class="text-balance text-dore text-base md:text-lg font-medium opacity-0" data-hero-anim>
+        <span class="si-ouvert">Uniquement sur commande, jusqu'au 9&nbsp;janvier<br></span><span class="si-clos">Commandes closes, merci !<br></span><span class="si-fetes">Retrait à Vias Plage jusqu'au 10 janvier à 12h</span><span class="si-hiver">Boutique de Vias Plage fermée pour la saison</span>
       </p>
-      <p class="text-white/55 text-sm mt-2 opacity-0" data-hero-anim>
-        Boutique de Vias Plage fermée, réouverture au printemps
+      <p class="si-fetes text-balance text-white/70 text-base mt-2 opacity-0" data-hero-anim>
+        La boulangerie est fermée&nbsp;: retrait devant la boutique
       </p>
       <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 mt-8 opacity-0" data-hero-anim>
-        <a href="#marche-de-noel" class="bg-dore text-noir text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-light transition-colors duration-300">Voir la carte de Noël</a>
-        <a href="https://wa.me/33640389301?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20b%C3%BBche%20de%20No%C3%ABl.%0AB%C3%BBche%20choisie%20%3A%20%0ADate%20de%20retrait%20%3A%20%0ANom%20%3A%20" target="_blank" rel="noopener" data-track="whatsapp" class="si-ouvert inline-flex items-center justify-center gap-2 border border-dore text-dore text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore hover:text-noir transition-colors duration-300"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.78 9.78 0 0 1-1.5-5.22c0-5.41 4.41-9.82 9.83-9.82 2.62 0 5.09 1.02 6.94 2.88a9.75 9.75 0 0 1 2.87 6.95c0 5.42-4.41 9.82-9.83 9.82zm8.36-18.18A11.74 11.74 0 0 0 12.04.17C5.5.17.18 5.49.18 12.03c0 2.09.55 4.13 1.59 5.93L.08 24l6.18-1.62a11.82 11.82 0 0 0 5.78 1.47h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.47-8.39z"/></svg>Réserver une bûche</a>
+        <a href="tel:0640389301" data-track="tel_galettes" class="si-fetes bg-dore text-noir text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-light transition-colors duration-300"><span class="si-ouvert">Commander au </span><span class="whitespace-nowrap">06 40 38 93 01</span></a>
+        <a href="#galettes" class="si-fetes border border-dore text-dore text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore hover:text-noir transition-colors duration-300">Voir les tarifs</a>
+        <a href="#creations" class="si-hiver bg-dore text-noir text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-light transition-colors duration-300">Découvrir nos produits</a>
       </div>
-      <p class="text-white/60 text-sm mt-4 opacity-0" data-hero-anim><span class="si-ouvert">Commandes jusqu'à ce soir. Vous préférez appeler ?</span><span class="si-clos">Commandes de bûches closes. Une question ?</span> <a href="tel:0640389301" data-track="tel_noel" class="tap text-dore font-semibold underline underline-offset-4 whitespace-nowrap">06 40 38 93 01</a></p>
 
       <!-- Réseaux sociaux · accès rapide -->
       <div class="flex items-center justify-center gap-7 mt-10 opacity-0" data-hero-anim>
@@ -368,39 +356,53 @@
     <div class="w-12 h-[1px] bg-dore/30"></div>
   </div>
 
-  <!-- ========== MARCHÉ DE NOËL 2026 ========== -->
-  <section id="marche-de-noel" class="relative py-20 md:py-28 bg-noir overflow-hidden">
+  <!-- ========== GALETTES DES ROIS & ROYAUMES 2027 · masqué tout seul le 10 janvier à 12h ========== -->
+  <section id="galettes" class="si-fetes relative py-20 md:py-28 bg-noir overflow-hidden">
     <div class="absolute top-1/3 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-dore/5 rounded-full blur-[200px] pointer-events-none"></div>
     <div class="relative max-w-7xl mx-auto px-6">
-      <div class="text-center max-w-2xl mx-auto mb-14 reveal">
-        <p class="font-script text-dore text-xl md:text-2xl mb-3">Vias · Hiver 2026</p>
-        <h2 class="font-serif italic text-[clamp(32px,5vw,60px)] font-semibold tracking-[-1px]">Retrouvez-nous au marché de Noël</h2>
+      <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+        <p class="font-script text-dore text-xl md:text-2xl mb-3">Épiphanie 2027</p>
+        <h2 class="font-serif italic text-[clamp(32px,5vw,60px)] font-semibold leading-[1.15] tracking-[-1px] text-balance">Galettes des rois et royaumes</h2>
         <div class="w-16 h-[1px] bg-dore/50 mx-auto mt-6 mb-6"></div>
-        <p class="text-white/70 text-lg leading-relaxed">Au marché de Noël de Vias, place des Arènes. Du <strong class="text-white">5 au 27 décembre</strong>, Les Délices de Farinette s'installent au chalet de Noël avec leurs bûches, trompe-l'œil de fêtes et douceurs artisanales.</p>
+        <p class="text-white/70 text-lg leading-relaxed">Uniquement sur commande, par téléphone. <strong class="text-white">La boulangerie est fermée</strong>&nbsp;: on vous remet votre commande devant la boutique, à Vias Plage.</p>
       </div>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-4xl mx-auto mb-14 reveal">
-        <div class="bg-noir-light border border-dore/15 rounded-2xl p-5 text-center"><p class="text-dore text-sm font-semibold uppercase tracking-wider mb-1">Retrait</p><p class="text-white text-base">Au chalet, tous les jours de 10h à 23h</p><p class="mt-3 bg-dore/15 text-dore text-sm font-semibold rounded-lg px-3 py-2">Le 24 : 10h à 19h<br>Le 25 : 10h à 12h30</p></div>
-        <div class="bg-noir-light border border-dore/15 rounded-2xl p-5 text-center"><p class="text-dore text-sm font-semibold uppercase tracking-wider mb-1">Bûches</p><p class="text-white text-base">Uniquement sur réservation</p><p class="si-ouvert mt-3 bg-dore/15 text-dore text-sm font-semibold rounded-lg px-3 py-2">Dernier jour pour commander : ce soir, 22 décembre</p><p class="si-clos mt-3 bg-dore/15 text-dore text-sm font-semibold rounded-lg px-3 py-2">Commandes closes depuis le 22 décembre</p></div>
-        <a href="tel:0640389301" data-track="tel_noel" class="relative bg-dore text-noir rounded-2xl p-5 text-center hover:bg-dore-light transition-colors"><span class="noel-hat" aria-hidden="true">🎅</span><p class="si-ouvert text-sm font-semibold uppercase tracking-wider mb-1">Commander</p><p class="si-clos text-sm font-semibold uppercase tracking-wider mb-1">Une question ?</p><p class="text-lg font-semibold">06 40 38 93 01</p></a>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-5xl mx-auto mb-6 reveal">
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-5 text-center"><p class="text-dore text-sm font-semibold uppercase tracking-wider mb-1">Commandes</p><p class="si-ouvert text-white text-base">Jusqu'au samedi 9 janvier</p><p class="si-clos text-white text-base">Closes depuis le 9 janvier</p></div>
+        <div class="bg-noir-light border border-white/5 rounded-2xl p-5 text-center"><p class="text-dore text-sm font-semibold uppercase tracking-wider mb-1">Retrait</p><p class="text-white text-base">Jusqu'au dimanche 10 janvier, 12h</p></div>
+        <a href="tel:0640389301" data-track="tel_galettes" class="bg-dore text-noir rounded-2xl p-5 text-center hover:bg-dore-light transition-colors"><p class="si-ouvert text-sm font-semibold uppercase tracking-wider mb-1">Commander</p><p class="si-clos text-sm font-semibold uppercase tracking-wider mb-1">Une question ?</p><p class="text-lg font-semibold">06 40 38 93 01</p></a>
       </div>
-      <div class="noel-carte columns-1 md:columns-2 lg:columns-3 gap-6 reveal">
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Bûches</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Bûche Poulain</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/65 text-sm leading-relaxed">Ganache montée chocolat au lait, crémeux noisette, praliné noisette, caramel beurre salé, biscuit noisette, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Casse-noisette</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse framboise/fraise, crémeux cassis/framboise, gélifié framboise, biscuit amande, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">La forêt</span><span class="text-dore font-semibold whitespace-nowrap">35 €</span></div><p class="text-white/65 text-sm leading-relaxed">Ganache montée à la pistache, crémeux pistache, praliné pistache, biscuit pistache, croustillant pistache.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">La passion</span><span class="text-dore font-semibold whitespace-nowrap">32 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse vanille, crémeux passion, gélifié passion, biscuit amande, croustillant amande.</p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Trompe-l'œil de fêtes</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Clémentine</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse vanille, crémeux clémentine, gélifié clémentine, biscuit amande, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pomme d'amour</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse vanille, insert pomme/caramel beurre salé, croustillant amande.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Marron</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse châtaigne, crémeux marrons, biscuit châtaigne, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Noisette</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Ganache montée noisette, praliné noisette, crémeux noisette, biscuit noisette, croustillant noisette.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain d'épices</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse cannelle, insert pomme/caramel beurre salé, biscuit pain d'épices, croustillant spéculos.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Flocon de neige</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse vanille, insert poire/vanille, biscuit amande, croustillant amande.</p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Oursons guimauve</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Classique</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/65 text-sm leading-relaxed">Chocolat au lait, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Caramel</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/65 text-sm leading-relaxed">Chocolat caramel, cœur caramel beurre salé, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pistache</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/65 text-sm leading-relaxed">Chocolat blanc, praliné pistache, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Framboise</span><span class="text-dore font-semibold whitespace-nowrap">2 €</span></div><p class="text-white/65 text-sm leading-relaxed">Chocolat blanc, gélifié framboise, guimauve vanille.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Coffret 8 oursons</span><span class="text-dore font-semibold whitespace-nowrap">14,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">2 oursons de chaque sorte, ou personnalisable.</p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Viennoiseries</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panettone classique</span><span class="text-dore font-semibold whitespace-nowrap">12,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Raisins secs et orange.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panettone chocolat</span><span class="text-dore font-semibold whitespace-nowrap">13,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">3 chocolats.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Croissant au beurre</span><span class="text-dore font-semibold whitespace-nowrap">1,30 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain au chocolat</span><span class="text-dore font-semibold whitespace-nowrap">1,50 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Cinnamon rolls</span><span class="text-dore font-semibold whitespace-nowrap">3,60 €</span></div><p class="text-white/65 text-sm leading-relaxed">Pâte à brioche, cannelle, glaçage.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini Nutella</span><span class="text-dore font-semibold whitespace-nowrap">4 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Pains spéciaux</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain aux figues</span><span class="text-dore font-semibold whitespace-nowrap">4,20 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain aux noix</span><span class="text-dore font-semibold whitespace-nowrap">4,20 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain châtaigne</span><span class="text-dore font-semibold whitespace-nowrap">4,90 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain au seigle</span><span class="text-dore font-semibold whitespace-nowrap">3,90 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Pain d'épices</span><span class="text-dore font-semibold whitespace-nowrap">5,90 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Salé</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Trompe-l'œil figues</span><span class="text-dore font-semibold whitespace-nowrap">9,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Mousse de foie gras, confits de figues, pain d'épices.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini périgourdin</span><span class="text-dore font-semibold whitespace-nowrap">8,50 €</span></div><p class="text-white/65 text-sm leading-relaxed">Magret de canard séché, confit de figues, éclats de noix.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini festif</span><span class="text-dore font-semibold whitespace-nowrap">7,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Jambon de dinde, camembert, confit d'oignons, confit de figues.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini raclette</span><span class="text-dore font-semibold whitespace-nowrap">6,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Raclette, jambon blanc.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Panini truffe</span><span class="text-dore font-semibold whitespace-nowrap">7,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Sauce truffe, jambon blanc, emmental.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Croque-monsieur</span><span class="text-dore font-semibold whitespace-nowrap">3,90 €</span></div><p class="text-white/65 text-sm leading-relaxed">Jambon blanc, emmental, béchamel.</p></li></ul></div>
-        <div class="bg-noir-light border border-white/5 rounded-2xl p-6"><h3 class="font-serif italic text-2xl font-semibold text-dore mb-2">Boissons</h3><ul><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Lait de poule</span><span class="text-dore font-semibold whitespace-nowrap">3 € / 4 €</span></div><p class="text-white/65 text-sm leading-relaxed">Comme dans les films de Noël américains. Avec ou sans alcool.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Chocolat chaud maison</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed">Supplément chantilly ou mini marshmallows : +0,50 € chacun.</p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Bière</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Coca</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Ice tea</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Jus</span><span class="text-dore font-semibold whitespace-nowrap">3 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li><li class="py-3 border-b border-white/5"><div class="flex justify-between gap-3"><span class="font-serif italic text-lg">Eau</span><span class="text-dore font-semibold whitespace-nowrap">1,50 €</span></div><p class="text-white/65 text-sm leading-relaxed"></p></li></ul></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto reveal">
+        <article class="bg-noir-light border border-white/5 rounded-2xl overflow-hidden">
+          <img src="assets/img/galette-des-rois.webp" alt="Galettes des rois feuilletées et couronne en papier, Les Délices de Farinette" width="1000" height="750" loading="lazy" class="w-full aspect-[4/3] object-cover">
+          <div class="p-6 md:p-8">
+            <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-dore mb-1">Galette des rois</h3>
+            <p class="text-white/65 text-base mb-3">Feuilletée et dorée au four.</p>
+            <ul><li class="flex items-baseline justify-between gap-3 py-3 border-b border-white/5 last:border-0"><span class="text-base">4 personnes</span><span class="text-dore text-lg font-semibold whitespace-nowrap">8,50 €</span></li><li class="flex items-baseline justify-between gap-3 py-3 border-b border-white/5 last:border-0"><span class="text-base">6 personnes</span><span class="text-dore text-lg font-semibold whitespace-nowrap">11,50 €</span></li><li class="flex items-baseline justify-between gap-3 py-3 border-b border-white/5 last:border-0"><span class="text-base">8 personnes</span><span class="text-dore text-lg font-semibold whitespace-nowrap">14,50 €</span></li></ul>
+          </div>
+        </article>
+        <article class="bg-noir-light border border-white/5 rounded-2xl overflow-hidden">
+          <img src="assets/img/royaume.webp" alt="Royaume brioché au sucre, Les Délices de Farinette" width="1000" height="750" loading="lazy" class="w-full aspect-[4/3] object-cover">
+          <div class="p-6 md:p-8">
+            <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-dore mb-1">Royaume</h3>
+            <p class="text-white/65 text-base mb-3">La couronne briochée du Midi, au sucre.</p>
+            <ul><li class="flex items-baseline justify-between gap-3 py-3 border-b border-white/5 last:border-0"><span class="text-base">4 personnes</span><span class="text-dore text-lg font-semibold whitespace-nowrap">12,90 €</span></li><li class="flex items-baseline justify-between gap-3 py-3 border-b border-white/5 last:border-0"><span class="text-base">6 personnes</span><span class="text-dore text-lg font-semibold whitespace-nowrap">18,90 €</span></li><li class="flex items-baseline justify-between gap-3 py-3 border-b border-white/5 last:border-0"><span class="text-base">8 personnes</span><span class="text-dore text-lg font-semibold whitespace-nowrap">24,90 €</span></li></ul>
+          </div>
+        </article>
+        <article class="md:col-span-2 bg-noir-light border border-white/5 rounded-2xl p-6 md:p-8">
+          <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 mb-5">
+            <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-dore">Oursons guimauve</h3>
+            <p class="text-base">Coffret de 8 : <span class="text-dore text-lg font-semibold whitespace-nowrap">14,90 €</span> <span class="text-white/65 whitespace-nowrap">&middot; 2 € l'unité</span></p>
+          </div>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-4"><li><p class="font-serif italic text-lg">Classique</p><p class="text-white/65 text-sm leading-relaxed">Chocolat au lait, guimauve vanille.</p></li><li><p class="font-serif italic text-lg">Caramel</p><p class="text-white/65 text-sm leading-relaxed">Chocolat caramel, cœur caramel beurre salé, guimauve vanille.</p></li><li><p class="font-serif italic text-lg">Pistache</p><p class="text-white/65 text-sm leading-relaxed">Chocolat blanc, praliné pistache, guimauve vanille.</p></li><li><p class="font-serif italic text-lg">Framboise</p><p class="text-white/65 text-sm leading-relaxed">Chocolat blanc, gélifié framboise, guimauve vanille.</p></li></ul>
+          <p class="text-white/65 text-sm mt-5">Coffret : 2 oursons de chaque sorte, ou personnalisable.</p>
+        </article>
       </div>
-      <p class="text-center text-white/65 text-sm mt-10">Paiement sur place<span class="si-ouvert"> &middot; Commandes de bûches jusqu'à ce soir, 22 décembre</span></p>
-      <!-- Marché de Noël 2026 : FAQ bûches, à retirer après le 27 décembre -->
       <div class="max-w-3xl mx-auto mt-14 space-y-3 reveal">
-        <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-center mb-6">Vos bûches de Noël à Vias</h3>
-        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Où acheter une bûche de Noël artisanale à Vias ?</summary><p class="text-white/60 text-base leading-relaxed mt-3">Au chalet des Délices de Farinette, au marché de Noël de Vias, place des Arènes, du 5 au 27 décembre 2026, tous les jours de 10h à 23h (le 24 décembre de 10h à 19h, le 25 de 10h à 12h30). Quatre bûches maison, sur commande jusqu'au 22 décembre : Bûche Poulain, Casse-noisette, La forêt et La passion.</p></details>
-        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Quel est le prix des bûches de Noël des Délices de Farinette ?</summary><p class="text-white/60 text-base leading-relaxed mt-3">Les bûches coûtent 32 € (Bûche Poulain, Casse-noisette, La passion) et 35 € (La forêt, à la pistache). Les trompe-l'œil de fêtes sont à 6,90 € pièce.</p></details>
-        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Jusqu'à quand commander sa bûche pour Noël ?</summary><p class="text-white/60 text-base leading-relaxed mt-3">Les commandes de bûches sont prises jusqu'au 22 décembre 2026 inclus, au 06 40 38 93 01. Après cette date, elles sont closes. Retrait au chalet, paiement sur place.</p></details>
+        <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-center mb-6">Votre galette des rois à Vias</h3>
+        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Où trouver une galette des rois artisanale à Vias ?</summary><p class="text-white/65 text-base leading-relaxed mt-3">Aux Délices de Farinette, à Vias Plage, uniquement sur commande au 06 40 38 93 01. La boulangerie est fermée pour la saison : le retrait se fait devant la boutique, avenue de la Méditerranée, jusqu'au dimanche 10 janvier 2027 à 12h.</p></details>
+        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Quel est le prix des galettes des rois et des royaumes ?</summary><p class="text-white/65 text-base leading-relaxed mt-3">La galette des rois coûte 8,50 € pour 4 personnes, 11,50 € pour 6 et 14,50 € pour 8. Le royaume coûte 12,90 € pour 4 personnes, 18,90 € pour 6 et 24,90 € pour 8.</p></details>
+        <details class="bg-noir-light border border-white/5 rounded-2xl px-6 py-4"><summary class="cursor-pointer font-semibold text-white text-base">Jusqu'à quand commander sa galette des rois ?</summary><p class="text-white/65 text-base leading-relaxed mt-3">Les commandes sont prises par téléphone au 06 40 38 93 01 jusqu'au samedi 9 janvier 2027 inclus, pour un retrait jusqu'au dimanche 10 janvier à 12h.</p></details>
       </div>
-
     </div>
   </section>
 
@@ -474,17 +476,17 @@
 
     <div class="relative max-w-7xl mx-auto px-6">
       <div class="text-center max-w-xl mx-auto reveal">
-        <p class="font-script text-dore-encre text-xl md:text-2xl mb-3">Bûches <a href="/commander.html" class="text-inherit no-underline" style="cursor:default" tabindex="-1" aria-label="Commande en ligne">&amp;</a> fêtes</p>
-        <!-- Marché de Noël 2026 : à retirer après le 27 décembre (remettre le teaser « Commande en ligne ») -->
+        <p class="font-script text-dore-encre text-xl md:text-2xl mb-3"><span class="si-fetes">Galettes</span><span class="si-hiver">Pains</span> <a href="/commander.html" class="text-inherit no-underline" style="cursor:default" tabindex="-1" aria-label="Commande en ligne">&amp;</a> <span class="si-fetes">royaumes</span><span class="si-hiver">entremets</span></p>
+        <!-- Galettes 2027 : après le 10 janvier, remettre le teaser « Commande en ligne » -->
         <h2 class="font-serif italic text-[clamp(32px,5vw,60px)] font-semibold tracking-[-1px] text-chocolat">
-          <span class="si-ouvert">Réservez votre bûche</span><span class="si-clos">Commandes closes, merci !</span>
+          <span class="si-ouvert">Commandez votre galette</span><span class="si-clos">Commandes closes, merci !</span><span class="si-hiver">Rendez-vous au printemps</span>
         </h2>
         <div class="w-16 h-[1px] bg-dore/40 mx-auto mt-6 mb-8"></div>
-        <p class="si-ouvert text-chocolat/70 text-lg leading-relaxed mb-3">Sur WhatsApp ou au <a href="tel:0640389301" data-track="tel_noel" class="tap text-dore-encre font-semibold hover:text-dore transition-colors">06 40 38 93 01</a>.</p>
-        <p class="si-ouvert text-chocolat font-semibold text-base mb-3">Dernier jour pour commander : ce soir, 22 décembre.</p>
-        <p class="si-clos text-chocolat/70 text-lg leading-relaxed mb-3">Vous avez réservé ? On vous attend au chalet, place des Arènes.</p>
-        <p class="text-chocolat/75 text-base mb-8">Retrait au chalet, paiement sur place.</p>
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3"><a href="https://wa.me/33640389301?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20une%20b%C3%BBche%20de%20No%C3%ABl.%0AB%C3%BBche%20choisie%20%3A%20%0ADate%20de%20retrait%20%3A%20%0ANom%20%3A%20" target="_blank" rel="noopener" data-track="whatsapp" class="si-ouvert inline-flex items-center justify-center gap-2 bg-chocolat text-creme text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-dark transition-colors"><svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.04 21.8h-.01a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37a9.78 9.78 0 0 1-1.5-5.22c0-5.41 4.41-9.82 9.83-9.82 2.62 0 5.09 1.02 6.94 2.88a9.75 9.75 0 0 1 2.87 6.95c0 5.42-4.41 9.82-9.83 9.82zm8.36-18.18A11.74 11.74 0 0 0 12.04.17C5.5.17.18 5.49.18 12.03c0 2.09.55 4.13 1.59 5.93L.08 24l6.18-1.62a11.82 11.82 0 0 0 5.78 1.47h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.47-8.39z"/></svg>Réserver une bûche</a><a href="tel:0640389301" data-track="tel_noel" class="inline-flex items-center justify-center border border-chocolat text-chocolat text-base font-semibold px-8 py-3.5 rounded-full hover:bg-chocolat hover:text-creme transition-colors">Appeler le 06 40 38 93 01</a></div>
+        <p class="si-ouvert text-chocolat/70 text-lg leading-relaxed mb-3">Uniquement par téléphone, jusqu'au samedi 9 janvier.</p>
+        <p class="si-clos text-chocolat/70 text-lg leading-relaxed mb-3">Vous avez commandé ? On vous attend à Vias Plage.</p>
+        <p class="si-fetes text-chocolat/75 text-base mb-8">La boulangerie est fermée&nbsp;: le retrait se fait devant la boutique, jusqu'au dimanche 10 janvier à 12h.</p>
+        <p class="si-hiver text-chocolat/70 text-lg leading-relaxed mb-8">La boutique de Vias Plage est fermée pour la saison. Suivez la réouverture sur Instagram.</p>
+        <div class="flex justify-center"><a href="tel:0640389301" data-track="tel_galettes" class="si-fetes inline-flex items-center justify-center bg-chocolat text-creme text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-dark transition-colors">Appeler le 06 40 38 93 01</a><a href="https://instagram.com/lesdelicesdefarinette" target="_blank" rel="noopener" class="si-hiver inline-flex items-center justify-center bg-chocolat text-creme text-base font-semibold px-8 py-3.5 rounded-full hover:bg-dore-dark transition-colors">Nous suivre sur Instagram</a></div>
       </div>
     </div>
   </section>
@@ -695,10 +697,15 @@
         </a>
 
         <!-- Commander -->
-        <a href="tel:0640389301" data-track="tel_noel" class="cta-card relative group block bg-noir-light border border-white/5 rounded-2xl p-8 text-center hover:border-dore/30 transition-all duration-500"><span class="noel-hat" aria-hidden="true">🎅</span>
+        <a href="tel:0640389301" data-track="tel_galettes" class="si-fetes cta-card group block bg-noir-light border border-white/5 rounded-2xl p-8 text-center hover:border-dore/30 transition-all duration-500">
           <span class="text-3xl block mb-5">📞</span>
           <h3 class="font-serif italic text-xl font-semibold mb-2"><span class="si-ouvert">Commander</span><span class="si-clos">Nous appeler</span></h3>
           <p class="text-white/65 text-sm">06 40 38 93 01</p>
+        </a>
+        <a href="https://www.facebook.com/delicesdefarinette" target="_blank" rel="noopener" class="si-hiver cta-card group block bg-noir-light border border-white/5 rounded-2xl p-8 text-center hover:border-dore/30 transition-all duration-500">
+          <span class="text-3xl block mb-5">💬</span>
+          <h3 class="font-serif italic text-xl font-semibold mb-2">Facebook</h3>
+          <p class="text-white/65 text-sm">Les nouvelles de la réouverture</p>
         </a>
       </div>
     </div>
@@ -716,11 +723,11 @@
         </h2>
       </div>
 
-      <!-- Marché de Noël 2026 : à retirer après le 27 décembre -->
-      <div class="reveal max-w-3xl mx-auto mb-12 bg-noir text-white rounded-2xl p-6 md:p-8 border border-dore/30 text-center">
-        <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-dore mb-3">Décembre : marché de Noël de Vias</h3>
-        <p class="text-white/80 text-base leading-relaxed">Place des Arènes · Jusqu'au 27 décembre · Tous les jours de 10h à 23h<br>Le 24 : 10h à 19h · Le 25 : 10h à 12h30</p>
-        <a href="tel:0640389301" data-track="tel_noel" class="inline-block mt-5 bg-dore text-noir text-base font-semibold px-7 py-3 rounded-full hover:bg-dore-light transition-colors"><span class="si-ouvert">Bûches au </span>06 40 38 93 01</a>
+      <!-- Galettes 2027 : masqué tout seul le 10 janvier à 12h -->
+      <div class="si-fetes reveal max-w-3xl mx-auto mb-12 bg-noir text-white rounded-2xl p-6 md:p-8 text-center">
+        <h3 class="font-serif italic text-2xl md:text-3xl font-semibold text-dore mb-3">Retrait des galettes à Vias Plage</h3>
+        <p class="text-white/80 text-base leading-relaxed">Devant la boulangerie, avenue de la Méditerranée<br>Uniquement sur commande, jusqu'au dimanche 10 janvier à 12h</p>
+        <a href="tel:0640389301" data-track="tel_galettes" class="inline-block mt-5 bg-dore text-noir text-base font-semibold px-7 py-3 rounded-full hover:bg-dore-light transition-colors">06 40 38 93 01</a>
       </div>
       <p class="text-center text-chocolat/75 text-base mb-6">Boutique de Vias Plage <span class="text-dore-encre font-medium">· fermée jusqu'au printemps</span></p>
 
@@ -752,7 +759,7 @@
               <span class="text-xl mt-0.5">🕐</span>
               <div>
                 <h3 class="font-serif italic text-lg font-semibold mb-1 text-chocolat">Horaires</h3>
-                <p class="text-chocolat/75 text-base"><span class="text-dore-encre font-medium">Du 5 au 27 décembre : chalet du marché de Noël de Vias, place des Arènes, tous les jours de 10h à 23h (le 24 décembre de 10h à 19h, le 25 de 10h à 12h30)</span><br>Boutique fermée jusqu'au printemps<br>En saison : 7j/7, de 7h à 19h</p>
+                <p class="text-chocolat/75 text-base"><span class="text-dore-encre font-medium">Boutique fermée jusqu'au printemps</span><br><span class="si-fetes">Retrait des commandes devant la boulangerie, jusqu'au 10 janvier à 12h<br></span>En saison : 7j/7, de 7h à 19h</p>
               </div>
             </div>
           </div>
@@ -763,7 +770,7 @@
               <div>
                 <h3 class="font-serif italic text-lg font-semibold mb-1 text-chocolat">Téléphone</h3>
                 <a href="tel:0467217659" class="tap text-dore-encre font-medium text-base hover:text-dore transition-colors">04 67 21 76 59</a>
-                <p class="text-chocolat/75 text-sm mt-1">Boutique fermée jusqu'au printemps. En décembre : <a href="tel:0640389301" data-track="tel_noel" class="tap text-dore-encre font-medium">06 40 38 93 01</a></p>
+                <p class="text-chocolat/75 text-sm mt-1">Boutique fermée jusqu'au printemps.<span class="si-fetes"> Pour commander une galette : <a href="tel:0640389301" data-track="tel_galettes" class="tap text-dore-encre font-medium">06 40 38 93 01</a></span></p>
               </div>
             </div>
           </div>
@@ -783,7 +790,7 @@
         <p class="font-script text-dore text-lg">Boulangerie &middot; Pâtisserie artisanale</p>
         <address class="not-italic text-white/65 text-sm leading-relaxed">
           Avenue de la Méditerranée, 34450 Vias Plage<br>
-          Boutique fermée jusqu'au printemps<br>Décembre : marché de Noël de Vias, place des Arènes &middot; <a href="tel:0640389301" data-track="tel_noel" class="tap hover:text-dore transition-colors">06 40 38 93 01</a>
+          Boutique fermée jusqu'au printemps<span class="si-fetes"><br>Galettes des rois et royaumes sur commande &middot; <a href="tel:0640389301" data-track="tel_galettes" class="tap hover:text-dore transition-colors">06 40 38 93 01</a></span>
         </address>
 
         <div class="flex items-center gap-6 mt-2">
@@ -823,7 +830,6 @@
   <script defer src="/assets/js/gsap.min.js"></script>
   <script defer src="/assets/js/ScrollTrigger.min.js"></script>
   <script defer src="main.js"></script>
-  <script defer src="noel.js"></script>
 
   <!-- Vercel Web Analytics · sans cookie, exempté de consentement -->
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>

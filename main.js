@@ -40,7 +40,7 @@ ScrollTrigger.create({
 
 // --- Desktop : le header se pose sous la bannière en haut de page,
 // puis remonte en haut de l'écran au scroll (plus de chevauchement).
-const ribbon = document.querySelector('.noel-ribbon');
+const ribbon = document.querySelector('.ribbon');
 function placeNav() {
   if (!ribbon || window.innerWidth < 768) { navbar.style.top = ''; return; }
   navbar.style.top = Math.max(0, ribbon.offsetHeight - window.scrollY) + 'px';
@@ -167,7 +167,7 @@ document.querySelectorAll('.section-ornament').forEach((el) => {
 // ==========================================
 // ÉVÉNEMENTS · Vercel Web Analytics : chaque lien de contact est compté
 // automatiquement (tel, WhatsApp, e-mail, itinéraire, réseaux, avis).
-// data-track="nom" sur un lien force un nom précis (ex. tel_noel).
+// data-track="nom" sur un lien force un nom précis (ex. tel_galettes).
 // ==========================================
 document.addEventListener('click', (e) => {
   const a = e.target.closest('a');

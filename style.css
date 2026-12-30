@@ -260,34 +260,6 @@ body::before {
   }
 }
 
-/* --- Marché de Noël 2026 : à retirer après le 27 décembre --- */
-.noel-ribbon {
-  background:
-    repeating-linear-gradient(135deg, rgba(255,255,255,0.06) 0 10px, transparent 10px 20px),
-    linear-gradient(180deg, #d4142f 0%, #a50d25 100%);
-  border-bottom: 2px solid #c9a96e;
-  box-shadow: inset 0 2px 0 #c9a96e, 0 6px 18px rgba(165,13,37,0.35);
-  text-shadow: 0 1px 2px rgba(0,0,0,0.35);
-}
-.noel-ribbon a { color: #fff3d6; }
-.noel-hat {
-  position: absolute;
-  top: 0;
-  right: 0;
-  font-size: 34px;
-  line-height: 1;
-  transform: translate(45%, -50%) rotate(18deg);
-  filter: drop-shadow(0 3px 4px rgba(0,0,0,0.35));
-  pointer-events: none;
-  z-index: 2;
-}
-
-/* Carte du marché : colonnes en flux (maçonnerie) pour éviter les trous */
-.noel-carte > div {
-  break-inside: avoid;
-  margin-bottom: 1.5rem;
-}
-
 /* Menu mobile : déborde de 200px en haut et en bas pour couvrir les zones
    sous la barre d'état et la barre Safari flottante (iOS 26), le contenu
    reste dans la zone visible grâce au padding équivalent. */
@@ -318,4 +290,9 @@ html.menu-open body > *:not(#navbar):not(#mobile-menu) {
   width: max(100%, 44px);
   height: 44px;
   transform: translate(-50%, -50%);
+}
+
+/* Bannière dorée sur mobile : burger foncé tant qu'on est en haut de page */
+@media (max-width: 767px) {
+  #navbar:not(.scrolled) #menu-toggle:not(.active) span { background-color: #0d0d0d; box-shadow: none; }
 }
